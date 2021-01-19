@@ -31,3 +31,24 @@ drwxr-xr-x  3 501  20       96 Jan 19 15:23 build/800-53_moderate/preferences
 ➜  macos_security git:(big_sur) ✗ ls -dn build/800-53_moderate/preferences/*
 -rw-r--r--  1 501  20  13688 Jan 19 15:23 build/800-53_moderate/preferences/org.800-53_moderate.audit.plist
 ----
+
+The `{baseline}_compliance.sh` script can either be run via an interactive menu or with `--check`/`--fix` flags. The non-interactive method can be used to run the check and fixes via a management system. 
+
+.Compliance Tool (Interactive)
+[source,bash]
+----
+➜  macos_security git:(big_sur) ✗ sudo ./build/800-53_moderate/800-53_moderate_compliance.sh
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+        M A I N - M E N U
+  macOS Security Compliance Tool
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Last compliance scan: No scans have been run
+
+1. View Last Compliance Report
+2. Run New Compliance Scan
+3. Run Commands to remediate non-compliant settings
+4. Exit
+Enter choice [ 1 - 4 ]
+----
+
+When generating the compliance script a `org.{baseline}.audit.plist` file will be created. This file is used to set the exemption status for rules and it can either exist in `/Library/Preferences/org.{baseline}.audit.plist` or added to an MDM as a custom configuration profile applied to the org.{baseline}.audit payload.

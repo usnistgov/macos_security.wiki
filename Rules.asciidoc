@@ -1,0 +1,94 @@
+:idprefix:
+:idseparator: - 
+ifndef::env-github[:icons: font]
+ifdef::env-github[]
+:status:
+:caution-caption: :fire:
+:important-caption: :exclamation:
+:note-caption: :paperclip:
+:tip-caption: :bulb:
+:warning-caption: :warning:
+endif::[]
+
+= Rules YAML Format
+
+*id*
+The id should match the file name, without the yaml file extension.
+
+*title*
+The title is a human-readable title of the rule.
+
+*discussion*
+The discussion should provide a concise description of the intended use of the rule.
+
+*check*
+Every rule will have a check. Most rules should be able to be validated and checked with a shell based check.
+
+*result*
+Expected results from the check.
+
+*fix*
+The fix will appear in a document when generated. If a fix includes `[source,bash]` the fix will be used for generating the script to enforce the rule.
+
+*references*
+The references include a CCE and a mapping of the security frameworks, guidance, and individual controls, which have been mapped to the rule.
+
+*macos*
+The version of macOS for which this rule is validated.
+
+*tags*
+Tags are keywords used to categorize and identify related rules and can be added to or modified as needed. Tags can also be used to make index-based searching of the rules faster and easier.
+
+*mobileconfig*
+The `mobileconfig` and `mobileconfig_info` are related. If `mobileconfig` is set to "true", the information required for creating the mobileconfig configuration profile is required in the `mobileconfig_info` area. 
+
+
+== Example:
+
+----
+id: os_airdrop_disable
+title: "Disable AirDrop"
+discussion:   
+  AirDrop _MUST_ be disabled to prevent file transfers to or from unauthorized devices.
+  
+  AirDrop allows users to share and receive files from other nearby Apple devices.
+check: |
+  /usr/bin/profiles -P -o stdout | /usr/bin/grep -c 'DisableAirDrop = 1'
+result:
+  integer: 1
+fix: |
+  This is implemented by a Configuration Profile.
+references:
+  cce:
+    - CCE-84747-5
+  cci: 
+    - CCI-000381
+  800-53r4:
+    - CM-7
+    - AC-3
+    - AC-18
+    - AC-20
+  srg:
+    - SRG-OS-000095-GPOS-00049
+  disa_stig:
+    - AOSX-15-002009
+  800-171r2:
+    - 3.1.1
+    - 3.1.2
+    - 3.1.16
+    - 3.1.20
+    - 3.4.6
+macOS:
+  - "10.15"
+tags:
+  - 800-171
+  - cnssi-1253
+  - 800-53r4_low
+  - 800-53r4_moderate
+  - 800-53r4_high
+  - STIG
+mobileconfig: true
+mobileconfig_info:
+  com.apple.NetworkBrowser:
+    DisableAirDrop: true
+----

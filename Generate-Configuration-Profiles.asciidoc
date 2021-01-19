@@ -1,0 +1,42 @@
+:idprefix:
+:idseparator: - 
+ifndef::env-github[:icons: font]
+ifdef::env-github[]
+:status:
+:caution-caption: :fire:
+:important-caption: :exclamation:
+:note-caption: :paperclip:
+:tip-caption: :bulb:
+:warning-caption: :warning:
+endif::[]
+
+Adding the `-p` flag to the `generate-guidance.py` script will generate configuration profiles for the rules that contain the following in the rules YAML file:
+
+[source,yaml]
+----
+mobileconfig: true
+mobileconfig_info:
+  com.apple.security.smartcard:
+    enforceSmartCard: true
+----
+
+.Generate Unsigned Configuration Profiles
+[source,bash]
+----
+➜  macos_security git:(big_sur) ./scripts/generate_guidance.py -p build/baselines/800-53r4_moderate.yaml
+----
+
+Adding the `-H` flag to the `generate-guidance.py` script will generate signed configuration profiles as well as unsigned for viewing. 
+
+.Get the Subject Key ID for signing
+[source,bash]
+----
+skid=$(security find-certificate -c "CodeSigning Certificate" -p | openssl asn1parse | awk -F: '/X509v3 Subject Key Identifier/ {getline; print $1}')
+security find-certificate -c "CodeSigning Certificate" -p | openssl asn1parse -strparse $skid | awk -F: '/HEX DUMP/{print $4}'
+----
+
+.Generate Signed Configuration Profiles
+[source,bash]
+----
+➜  macos_security git:(big_sur) ./scripts/generate_guidance.py -p -H <HASHVAULE> build/baselines/800-53r4_moderate.yaml
+----

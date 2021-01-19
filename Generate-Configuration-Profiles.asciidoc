@@ -38,5 +38,5 @@ security find-certificate -c "CodeSigning Certificate" -p | openssl asn1parse -s
 .Generate Signed Configuration Profiles
 [source,bash]
 ----
-➜  macos_security git:(big_sur) ./scripts/generate_guidance.py -p -H <HASHVAULE> build/baselines/800-53r4_moderate.yaml
+➜  macos_security git:(big_sur) ./scripts/generate_guidance.py -p -H <HASHVALUE> build/baselines/800-53r4_moderate.yaml
 ----

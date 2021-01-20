@@ -12,7 +12,7 @@ endif::[]
 
 To generate the guidance files (AsciiDoc, HTML, and PDF) run the `generate-guidance.py` script and point it to either one of the built-in `baseline.yaml` files or a custom `baseline.yaml` file created by the `generate-baseline.py` script.
 
-.Built-in Baseline
+.*Built-in Baseline*
 [source,bash]
 ----
 ➜  macos_security git:(big_sur) ./scripts/generate_guidance.py baselines/800-53_moderate.yaml
@@ -21,13 +21,13 @@ Output path: /Users/mscp/src/macos_security/build/800-53_moderate/800-53_moderat
 Generating HTML file from AsciiDoc...
 Generating PDF file from AsciiDoc...
 
-➜  macos_security git:(big_sur) ls -dn build/800-53r4_moderate/*
--rw-r--r--  1 501  20   260525 Jan 19 13:47 build/800-53r4_moderate/800-53r4_moderate.adoc
--rw-r--r--  1 501  20   861254 Jan 19 13:47 build/800-53r4_moderate/800-53r4_moderate.html
--rw-r--r--  1 501  20  2675654 Jan 19 13:47 build/800-53r4_moderate/800-53r4_moderate.pdf
+➜  macos_security git:(big_sur) ls -dn 800-53_moderate/*
+-rw-r--r--  1 501  20   259522 Jan 19 15:23 800-53_moderate/800-53_moderate.adoc
+-rw-r--r--  1 501  20   859486 Jan 19 15:23 800-53_moderate/800-53_moderate.html
+-rw-r--r--  1 501  20  2667622 Jan 19 15:23 800-53_moderate/800-53_moderate.pdf
 ----
 
-.Custom Baseline
+.*Custom Baseline*
 [source,bash]
 ----
 macos_security git:(big_sur) ./scripts/generate_guidance.py build/baselines/800-53r4_moderate.yaml

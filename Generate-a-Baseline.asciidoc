@@ -20,7 +20,7 @@ The project provides the following Baselines:
 * NIST 800-171 
 * CNSSI 1253
 
-If you want to create your own baseline or modify an existing baseline, the `generate-baseline.py` found in the scripts folder will generate a `baseline.yaml` file containing all the rules with the provided tag. The `baseline.yaml` is what is required to run the `generate-guidance.py` script. 
+If you want to create your own baseline or modify an existing baseline, the `generate-baseline.py` found in the scripts folder will generate a `baseline.yaml` file containing all the rules with the provided tag. The `baseline.yaml` is required to run the `generate-guidance.py` script. 
 
 .*Get a list of available tags*
 [source,bash]

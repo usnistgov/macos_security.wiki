@@ -20,7 +20,7 @@ mobileconfig_info:
     enforceSmartCard: true
 ----
 
-.Generate Unsigned Configuration Profiles
+.*Generate Unsigned Configuration Profiles*
 [source,bash]
 ----
 ➜  macos_security git:(big_sur) ./scripts/generate_guidance.py -p build/baselines/800-53r4_moderate.yaml
@@ -30,14 +30,14 @@ Adding the `-H` flag to the `generate-guidance.py` script will generate signed c
 
 NOTE: This feature has not been added to the `main` branch yet.
 
-.Get the Subject Key ID for signing
+.*Get the Subject Key ID for signing*
 [source,bash]
 ----
 skid=$(security find-certificate -c "CodeSigning Certificate" -p | openssl asn1parse | awk -F: '/X509v3 Subject Key Identifier/ {getline; print $1}')
 security find-certificate -c "CodeSigning Certificate" -p | openssl asn1parse -strparse $skid | awk -F: '/HEX DUMP/{print $4}'
 ----
 
-.Generate Signed Configuration Profiles
+.*Generate Signed Configuration Profiles*
 [source,bash]
 ----
 ➜  macos_security git:(big_sur) ./scripts/generate_guidance.py -p -H <HASHVALUE> build/baselines/800-53r4_moderate.yaml

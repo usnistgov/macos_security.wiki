@@ -10,7 +10,7 @@ ifdef::env-github[]
 :warning-caption: :warning:
 endif::[]
 
-Adding the `-p` flag to the `generate-guidance.py` script will generate configuration profiles for the rules that contain the following in the rules YAML file:
+Adding the `-p` flag to the `generate-guidance.py` script will generate configuration profiles and the corresponding plists for the rules that contain the following in the rules YAML file:
 
 [source,yaml]
 ----

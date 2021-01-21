@@ -22,7 +22,7 @@ The project provides the following Baselines:
 
 If you want to create your own baseline or modify an existing baseline, the `generate-baseline.py` found in the scripts folder will generate a `baseline.yaml` file containing all the rules with the provided tag. The `baseline.yaml` is what is required to run the `generate-guidance.py` script. 
 
-.Get a list of available tags
+.*Get a list of available tags*
 [source,bash]
 ----
 ➜  macos_security git:(big_sur) ./scripts/generate_baseline.py -l
@@ -40,7 +40,7 @@ stig
 supplemental
 ----
 
-.Generate a new baseline
+.*Generate a new baseline*
 [source,bash]
 ----
 ➜  macos_security git:(big_sur) ./scripts/generate_baseline.py -k 800-53r4_moderate

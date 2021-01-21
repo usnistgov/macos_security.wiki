@@ -10,7 +10,7 @@ ifdef::env-github[]
 :warning-caption: :warning:
 endif::[]
 
-Adding the `-p` flag to the `generate-guidance.py` script will generate configuration profiles and the corresponding plists for the rules that contain the following in the rules YAML file:
+Adding the `-p` flag to the `generate-guidance.py` script will generate configuration profiles and the corresponding plists for the rules that have the `mobileconfig` set to true in the rules YAML file.
 
 [source,yaml]
 ----
@@ -30,7 +30,7 @@ Adding the `-H` flag to the `generate-guidance.py` script will generate signed c
 
 NOTE: This feature has not been added to the `main` branch yet.
 
-.*Get the Subject Key ID for signing*
+.*Get the Subject Key ID for Signing*
 [source,bash]
 ----
 skid=$(security find-certificate -c "CodeSigning Certificate" -p | openssl asn1parse | awk -F: '/X509v3 Subject Key Identifier/ {getline; print $1}')

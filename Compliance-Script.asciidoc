@@ -34,8 +34,6 @@ drwxr-xr-x  3 501  20       96 Jan 19 15:23 build/800-53_moderate/preferences
 
 When generating the compliance script a `org.{baseline}.audit.plist` will be created. The `org.{baseline}.audit.plist` is used to set an exemption to rules that users in your organization have approval for, so compliance checks can succeed without findings. It can either exist in `/Library/Preferences/org.{baseline}.audit.plist` or applied via a custom configuration profile.
 
-NOTE: If `org.{baseline}.audit.plist` is not set, the script will set `exempt` to false.
-
 To set an exemption for a rule, `exempt` should be set to true and an `exempt_reason` should be added. To set an exemption for `auth_smartcard_enforce` the rule, run the following:
 
 [source,bash]
@@ -50,6 +48,8 @@ Dict {
     exempt_reason = Reader Issues
 }
 ----
+
+NOTE: If `org.{baseline}.audit.plist` is not set, the script will set `exempt` to false.
 
 The `{baseline}_compliance.sh` script can run interactively or with the --check/--fix flags. To run the script interactively run the following command:
 

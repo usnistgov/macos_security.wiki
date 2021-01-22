@@ -67,5 +67,6 @@ mobileconfig_info:
 To add an existing rule, follow these steps:
 
 . Create a new rules.yaml file in the `custom` folder.
+.. If the rule contains a configuration profile payload not in the project, add the new payload to `supported_payloads.yaml` in the `includes` folder.
 . Run `generate_baseline.py` to add the new rule to your baseline.
 . Run `generate_guidance.py` against the customized baseline.

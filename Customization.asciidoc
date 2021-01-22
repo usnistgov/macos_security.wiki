@@ -31,7 +31,7 @@ check: |
   /usr/bin/profiles -P -o stdout | /usr/bin/awk -F "= " '/timeServer/{print $2}' | /usr/bin/tr -d ';' | /usr/bin/tr -d '"'
 result:
 - string: "time-a.nist.gov,time-b.nist.gov"
-+ string: "time-a.nist.gov,time-b.nist.gov"
++ string: "time.company.com"
 fix: |
   This is implemented by a Configuration Profile.
 references:

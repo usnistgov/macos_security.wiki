@@ -54,7 +54,7 @@ references:
       - Custom Reference 1
     URL:
       - https://www.apple.com
-    Remediation ToolL
+    Remediation Tool:
       - MDM
 macOS:
   - "11.0"

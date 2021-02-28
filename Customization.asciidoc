@@ -52,6 +52,7 @@ references:
   custom:
     Custom:
       - Custom Reference 1
+      - Custom Reference 2
     URL:
       - https://www.apple.com
     Remediation Tool:

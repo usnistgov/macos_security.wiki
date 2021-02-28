@@ -49,14 +49,14 @@ references:
     - APPL-11-000014
   800-171r2:
     - 3.3.7
-  custom:
-    Custom:
-      - Custom Reference 1
-      - Custom Reference 2
-    URL:
-      - https://www.apple.com
-    Remediation Tool:
-      - MDM
++ custom:
++   Custom:
++     - Custom Reference 1
++     - Custom Reference 2
++   URL:
++     - https://www.apple.com
++   Remediation Tool:
++     - MDM
 macOS:
   - "11.0"
 tags:

@@ -82,4 +82,4 @@ Thu Jan 21 15:09:41 UTC 2021 auth_smartcard_certificate_trust_enforce_moderate p
 Thu Jan 21 15:09:41 UTC 2021 auth_smartcard_enforce has an exemption (Reason: Broken Reader)
 ----
 
-NOTE: To add a custom reference in front of the rule in the `{baseline}_baseline.log` use the `-r` flag along with the custom reference *(case sensitive)* when running the `generate_guidance.py` script. 
+TIP: To add a custom reference in front of the rule in the `{baseline}_baseline.log` use the `-r` flag along with the custom reference *(case sensitive)* when running the `generate_guidance.py` script. 

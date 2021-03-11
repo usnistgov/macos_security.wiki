@@ -49,9 +49,7 @@ Dict {
 }
 ----
 
-NOTE: If `org.{baseline}.audit.plist` is not set, the script will default `exempt` to false.
-
-IMPORTANT: This feature has not been added to the `main` branch yet.
+NOTE: If `org.{baseline}.audit.plist` is not set, the script will default `exempt` to false. This feature has not been added to the `main` branch yet.
 
 The `{baseline}_compliance.sh` script can run interactively or with the --check/--fix flags. To run the script interactively run the following command:
 
@@ -84,4 +82,4 @@ Thu Jan 21 15:09:41 UTC 2021 auth_smartcard_certificate_trust_enforce_moderate p
 Thu Jan 21 15:09:41 UTC 2021 auth_smartcard_enforce has an exemption (Reason: Broken Reader)
 ----
 
-TIP: To add a custom reference in front of the rule in the `{baseline}_baseline.log` use the `-r` flag along with the custom reference *(case sensitive)* when running the `generate_guidance.py` script. 
+TIP: To add a custom reference in front of the rule in the `{baseline}_baseline.log` use the `-r` flag along with the custom reference *(case sensitive)* when running the `generate_guidance.py` script. This feature has not been added to the `main` branch yet.

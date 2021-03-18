@@ -78,5 +78,3 @@ To add an new rule, follow these steps:
 .. If the rule contains a configuration profile payload not in the project, add the new payload to `supported_payloads.yaml` in the `includes` folder.
 . Run `generate_baseline.py` to add the new rule to your baseline.
 . Run `generate_guidance.py` against the customized baseline.
-
-IMPORTANT: The custom fields feature is not in `main` yet.

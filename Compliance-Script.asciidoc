@@ -51,8 +51,6 @@ Dict {
 
 NOTE: If `org.{baseline}.audit.plist` is not set, the script will default `exempt` to false.
 
-IMPORTANT: This exemption feature has not been added to the `main` branch yet.
-
 The `{baseline}_compliance.sh` script can run interactively or with the --check/--fix flags. To run the script interactively run the following command:
 
 [source,bash]

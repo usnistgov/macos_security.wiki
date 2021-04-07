@@ -26,7 +26,7 @@ When running generate guidance, the first argument given must be the baseline de
 [source,bash]
 ----
 python3 ./scripts/generate_guidance.py -h
-usage: generate_guidance.py [-h] [-l LOGO] [-p] [-s] [-x] baseline
+usage: generate_guidance.py [-h] [-l LOGO] [-p] [-r REFERENCE] [-s] [-x] [-H HASH] baseline
 
 Given a baseline, create guidance documents and files.
 
@@ -37,8 +37,11 @@ optional arguments:
   -h, --help            show this help message and exit
   -l LOGO, --logo LOGO  Full path to logo file to be included in the guide.
   -p, --profiles        Generate configuration profiles for the rules.
+  -r REFERENCE, --reference REFERENCE
+                        Use the reference ID instead of rule ID for identification.
   -s, --script          Generate the compliance script for the rules.
   -x, --xls             Generate the excel (xls) document for the rules.
+  -H HASH, --hash HASH  sign the configuration profiles with subject key ID (hash value without spaces)
 ----
 
 *Example:*

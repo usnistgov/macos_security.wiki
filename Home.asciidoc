@@ -22,6 +22,7 @@ The project currently supports the following US Federal published guides:
 ** FISMA Moderate
 ** FISMA Low
 * NIST 800-171 (https://csrc.nist.gov/publications/detail/sp/800-171/rev-2/final)
+* DISA STIG (https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apple_macOS_11_V1R1_STIG.zip)
 * CNSSI 1253 (https://www.cnss.gov/CNSS/issuances/Instructions.cfm)
 
 *Development Team*: This effort is a joint project of federal operational IT Security staff and macOS Administrators and is published as a collaboration of: National Institute of Standards and Technology (NIST) (https://www.nist.gov), National Aeronautics and Space Administration (NASA) (https://www.nasa.gov), Defense Information Systems Agency (DISA) (https://www.disa.mil), and Los Alamos National Lab (LANL) (https://www.lanl.gov).  

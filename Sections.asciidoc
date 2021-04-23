@@ -32,6 +32,7 @@ The description of each section as it would appear in the guide.
 . not_applicable
 . passwordpolicy
 . permanent
+. srg
 . supplemental
 . systempreferences
 ----

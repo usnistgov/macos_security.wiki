@@ -1,0 +1,46 @@
+:idprefix:
+:idseparator: - 
+ifndef::env-github[:icons: font]
+ifdef::env-github[]
+:status:
+:caution-caption: :fire:
+:important-caption: :exclamation:
+:note-caption: :paperclip:
+:tip-caption: :bulb:
+:warning-caption: :warning:
+endif::[]
+
+The generate mapping script takes a CSV file with a mapping of one compliance framework to another. It will then generate the custom rule files with the appropriate references and tags and custom baseline file.
+
+The default is for the script to map NIST 800-53r5 to the first column in the CSV. But you may specify a compliance framework to use, using the `-f` option.
+
+The CSV file must be formatted in two columns. The first column is the compliance framework that is being mapped to a framework in the project. The second column is a compliance framework in the project.
+
+*CSV Format*
+----
+800-171r2,800-53r5
+3.1.1,"AC-2, AC-3, AC-17"
+3.1.2,"AC-2, AC-3, AC-17"
+3.1.3,AC-4
+3.1.4,AC-5
+----
+
+*Generate custom rule files*
+[source,bash]
+----
+➜  macos_security git:(big_sur) ./scripts/generate_mapping.py ~/Desktop/171-to-53.csv
+Mapping CSV: /Users/rmg2/Desktop/171-to-53.csv
+Source compliance framework: 800-53r5
+auth_pam_login_smartcard_enforce - 800-53r5 IA-2(1) maps to 800-171r2 3.5.3
+auth_pam_login_smartcard_enforce - 800-53r5 IA-2(8) maps to 800-171r2 3.5.4
+auth_smartcard_allow - 800-53r5 IA-2(1) maps to 800-171r2 3.5.3
+auth_pam_sudo_smartcard_enforce - 800-53r5 IA-2(1) maps to 800-171r2 3.5.3
+auth_pam_sudo_smartcard_enforce - 800-53r5 IA-2(8) maps to 800-171r2 3.5.4
+auth_smartcard_enforce - 800-53r5 IA-2 maps to 800-171r2 3.5.1
+....
+sysprefs_improve_siri_dictation_disable - 800-53r5 AC-20 maps to 800-171r2 3.1.20
+sysprefs_improve_siri_dictation_disable - 800-53r5 CM-7 maps to 800-171r2 3.4.6
+sysprefs_improve_siri_dictation_disable - 800-53r5 CM-7(1) maps to 800-171r2 3.4.7
+800-171r2.yaml baseline file created in build/800-171r2/baseline/
+Move all of the folders in rules into the custom folder.
+----

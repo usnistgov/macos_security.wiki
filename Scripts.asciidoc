@@ -46,9 +46,9 @@ optional arguments:
 
 *Example:*
 ----
-python3 scripts/generate_guidance.py baselines/800-53_moderate.yaml
-Profile YAML: baselines/800-53_moderate.yaml
-Output path: /Users/mscp/src/macos_security/build/800-53_moderate/800-53_moderate.adoc
+python3 scripts/generate_guidance.py baselines/800-53r5_moderate.yaml
+Profile YAML: baselines/800-53r5_moderate.yaml
+Output path: /Users/mscp/src/macos_security/build/800-53r5_moderate/800-53r5_moderate.adoc
 Generating HTML file from AsciiDoc...
 Generating PDF file from AsciiDoc...
 ----
@@ -77,7 +77,7 @@ NOTE: If the script is called without any flags it will provide a list of all po
 
 *Example:*
 ----
-python3 scripts/generate_baseline.py -k 800_53r4_moderate
+python3 scripts/generate_baseline.py -k all_rules
 ----
 
 == yaml-to-oval.py

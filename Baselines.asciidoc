@@ -16,7 +16,7 @@ Baseline files are used for the creation of the guide, scripts, and mobileconfig
 
 *title*
 
-A human-readable title for the baseline (e.g., "macOS 10.15: Security Configuration - 800-53 High"). 
+A human-readable title for the baseline (e.g., "macOS 11 Security Configuration:NIST SP 800-53 Rev 5 High Impact Security Baseline"). 
 
 *description*
 
@@ -31,9 +31,9 @@ A description of the baseline.
 *Example*
 
 ----
-title: "Apple macOS 10.15 (Catalina) Test Baseline"
+title: "Apple macOS 11 (Big Sur) Test Baseline"
 description: |
-  This guide describes the prudent actions to take when securing a macOS 10.15 system against the Test Baseline.   
+  This guide describes the prudent actions to take when securing a macOS 11 system against the Test Baseline.   
 profile:
   - section: "Authentication"
     rules:

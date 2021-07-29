@@ -30,9 +30,10 @@ templates/  ---> AsciiDoc templates
 === baselines
 The baselines directory contains the defined baseline files for:
 
-* Low, Moderate, and High baselines from NIST SP 800-53 rev4
+* Low, Moderate, and High baselines from NIST SP 800-53 rev5
 * NIST SP 800-171 Rev2
 * CNSSI-1253
+* DISA STIG
 * A baseline for all the rules in this repository
 
 === build

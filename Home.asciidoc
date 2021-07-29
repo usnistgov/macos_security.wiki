@@ -17,7 +17,7 @@ This project is a programmatic approach to security policy and can produce outpu
 
 The project currently supports the following US Federal published guides:
 
-* NIST 800-53 (https://csrc.nist.gov/publications/detail/sp/800-53/rev-4/final)
+* NIST 800-53 (https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
 ** FISMA High
 ** FISMA Moderate
 ** FISMA Low

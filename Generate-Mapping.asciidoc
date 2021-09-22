@@ -22,7 +22,7 @@ The generate mapping script allows you to quickly create custom rules and baseli
 3.1.4,AC-5
 ----
 
-By default, the script is designed to map a framework to NIST 800-53r5. Adding `-f` allows you to map to another supported framework.
+By default, the script is designed to map a framework to NIST SP 800-53r5. Adding `-f` allows you to map to another supported framework.
 
 *Generate custom rule files*
 [source,bash]

@@ -57,14 +57,10 @@ If additional rules have been created, they must be included in the `all_rules.y
 * Generate a report from the XCCDF document to be used for quality checking. - `xccdf.html`
 * Generate the SCAP data stream document using the XCCDF and OVAL documents.  - `datastream.xml`
 
-The default baselines generated are for 800-53 Rev 4. In order to change the profiles the regular expression in line 347 of the file `html-to-xccdf.xsl` must be edited to include more baselines. These are based off of the `tag` keywords found in each rule file.
 
-[source,bash]
-----
-<xsl:when test="matches(., '^800-53r4')">
-----
+The SCAP profiles are generated off of the `tag` keywords found in each rule file excluding `inherent`, `permanent`, `n_a`, `none`, `manual`, `i386`, `arm64`, `supplemental`.
 
-Different versions of the macOS will require changes to the CPE dictionary `macos-cpe-dictionary.xml` and CPE Oval `macos-cpe-oval.xml` to test the required version. And a chance to line 306 of the file `html-to-xccdf.xsl` to the desired CPE of the platform.
+Different versions of the macOS will require changes to the CPE dictionary `macos-cpe-dictionary.xml` and CPE Oval `macos-cpe-oval.xml` to test the required version. And a chance to line 306 of the file `html-to-xccdf.xsl` to the desired CPE of the platform. 
 
 [source,bash]
 ----

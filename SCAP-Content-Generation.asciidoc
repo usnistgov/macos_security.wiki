@@ -29,7 +29,7 @@ The link:https://www.saxonica.com/products/PD10/HE.pdf[HE] variant, which is ope
 * Saxon requires the installation of a JavaJDK.
 
 *Note*
-The version of tidy included in macOS is an old version that will not work. 
+The version of tidy included in macOS is an out of date version that will not work. 
 
 *Optional components*
 

@@ -18,7 +18,6 @@ endif::[]
 . Python3
   . Python3 Modules
     . pyyaml
-    . lxml
     . xlwt
 . Ruby
   . Gemfiles

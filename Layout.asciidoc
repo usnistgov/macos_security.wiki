@@ -22,6 +22,7 @@ custom/     ---> Custom rules and sections
 includes/   ---> YAML-based libraries for build scripts
 rules/      ---> Rules for securing the operating system; YAML content 
                  with one rule per file
+SCAP/       ---> Makefile, scripts, and required content for SCAP generation
 scripts/    ---> Scripts to generate reports and configuration 
 sections/   ---> YAML configurations for sections in generating the guides
 templates/  ---> AsciiDoc templates
@@ -34,6 +35,7 @@ The baselines directory contains the defined baseline files for:
 * NIST SP 800-171 Rev2
 * CNSSI-1253
 * DISA STIG
+* CIS Controls Version 8
 * A baseline for all the rules in this repository
 
 === build
@@ -57,6 +59,9 @@ The rules directory includes the following categories of control settings for co
 * pwpolicy - configuration and enforcement of password policy.
 * supplemental - additional information to support the guidance provided by the baselines. 
 * sysprefs - configuration and enforcement of settings controlled within the System Preferences application.
+
+=== SCAP
+The SCAP directory is where required Extensible Stylesheet Language Transformations(XSL) files are stored, along with the CPE oval and definition, and scripts to generate an SCAP document.
 
 === scripts
 The scripts directory is where scripts that will be used to create specific baselines are stored, along with the required files for them.

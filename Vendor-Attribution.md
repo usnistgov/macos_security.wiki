@@ -10,13 +10,13 @@ CIS macOS Benchmark
 
 [https://www.cisecurity.org/benchmark/apple_os](https://www.cisecurity.org/benchmark/apple_os)
 
-Mosyle Business
-
-[https://business.mosyle.com/solutions/macos/hardening](https://business.mosyle.com/solutions/macos/hardening)
-
 Jamf Compliance Reporter
 
 [https://marketplace.jamf.com/details/compliance-reporter/](https://marketplace.jamf.com/details/compliance-reporter/)
+
+Mosyle Business
+
+[https://business.mosyle.com/solutions/macos/hardening](https://business.mosyle.com/solutions/macos/hardening)
 
 Tenable
 

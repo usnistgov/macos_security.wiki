@@ -6,6 +6,10 @@ Apple Professional Services
 
 [https://support.apple.com/guide/deployment/professional-services-services/web](https://support.apple.com/guide/deployment/professional-services-services/web)
 
+CIS macOS Benchmark
+
+[https://www.cisecurity.org/benchmark/apple_os](https://www.cisecurity.org/benchmark/apple_os)
+
 Mosyle Business
 
 [https://business.mosyle.com/solutions/macos/hardening](https://business.mosyle.com/solutions/macos/hardening)

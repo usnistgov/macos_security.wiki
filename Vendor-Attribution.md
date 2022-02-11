@@ -2,18 +2,18 @@ This is a list of 3rd party products from vendors that have implemented the macO
 
 Identification is not intended to imply recommendation or endorsement by the National Institute of Standards and Technology, nor is it intended to imply that the software identified are necessarily the best available for the purpose.
 
-* Mosyle Business
+Mosyle Business
 
 [https://business.mosyle.com/solutions/macos/hardening](https://business.mosyle.com/solutions/macos/hardening)
 
-* Jamf Compliance Reporter
+Jamf Compliance Reporter
 
 [https://marketplace.jamf.com/details/compliance-reporter/](https://marketplace.jamf.com/details/compliance-reporter/)
 
-* Tenable
+Tenable
 
 [https://www.tenable.com](https://www.tenable.com)
 
-* Naval Information Warfare Center Atlantic SCC
+Naval Information Warfare Center Atlantic SCC
 
 [https://www.niwcatlantic.navy.mil/scap/](https://www.niwcatlantic.navy.mil/scap/)

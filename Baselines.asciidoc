@@ -22,6 +22,10 @@ A human-readable title for the baseline (e.g., "macOS 11 Security Configuration:
 
 A description of the baseline.
 
+*authors*
+
+A list of authors of the baseline file.
+
 *profile*
 
 * section - this relates to a section (as defined in the `sections` directory) to be used in generating a baseline guide.
@@ -31,9 +35,14 @@ A description of the baseline.
 *Example*
 
 ----
-title: "Apple macOS 11 (Big Sur) Test Baseline"
+title: "Apple macOS 12 (Monterey) Test Baseline"
 description: |
-  This guide describes the prudent actions to take when securing a macOS 11 system against the Test Baseline.   
+  This guide describes the prudent actions to take when securing a macOS 12 system against the Test Baseline.   
+authors: |
+  |===
+  |John Smith|NIST
+  |Jack Doe|NIST
+  |===
 profile:
   - section: "Authentication"
     rules:

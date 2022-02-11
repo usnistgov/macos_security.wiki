@@ -1,6 +1,6 @@
-This is a list of products from vendors that have implemented information from the macOS Security Compliance Project.
+The following products have implemented various portions of the macOS Security Compliance Project.
 
-Identification is not intended to imply recommendation or endorsement by the National Institute of Standards and Technology, nor is it intended to imply that the software identified are necessarily the best available for the purpose.
+Product and/or vendor acknowledgement does not constitute recommendation or endorsement by the National Institute of Standards and Technology. 
 
 Apple Professional Services
 

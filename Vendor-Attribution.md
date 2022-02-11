@@ -1,4 +1,4 @@
-This is a list of 3rd party products from vendors that have implemented information from the macOS Security Compliance Project.
+This is a list of products from vendors that have implemented information from the macOS Security Compliance Project.
 
 Identification is not intended to imply recommendation or endorsement by the National Institute of Standards and Technology, nor is it intended to imply that the software identified are necessarily the best available for the purpose.
 

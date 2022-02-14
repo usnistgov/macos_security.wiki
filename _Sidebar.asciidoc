@@ -25,4 +25,5 @@
 == More Information
 
 * https://github.com/usnistgov/macos_security/wiki/Contributing[*Contributing*]
+* https://github.com/usnistgov/macos_security/wiki/Vendor-Attribution[*Vendor Attribution*]
 * https://github.com/usnistgov/macos_security/wiki/FAQ[*FAQ*]

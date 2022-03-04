@@ -8,7 +8,7 @@ https://support.apple.com/guide/deployment/professional-services-services/web[ht
 
 *CIS macOS Benchmark*
 
-"By contributing our secure configuration expertise to the NIST macOS Security Compliance Project, we are supporting our mission in making the connected world a safer place by promoting timely, consistent macOS configuration security best practices which will help people, businesses, and governments better protect themselves against pervasive cyber threats." – Center for Internet Security (CIS)
+"By contributing our secure configuration expertise to the NIST macOS Security Compliance Project, we are supporting our mission in making the connected world a safer place by promoting timely, consistent macOS configuration security best practices which will help people, businesses, and governments better protect themselves against pervasive cyber threats." -- Center for Internet Security (CIS)
 
 https://www.cisecurity.org/benchmark/apple_os[https://www.cisecurity.org/benchmark/apple_os]
 

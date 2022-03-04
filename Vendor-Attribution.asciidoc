@@ -1,4 +1,4 @@
-The following products have implemented various portions of the macOS Security Compliance Project.
+The following products have contributed or implemented various portions of the macOS Security Compliance Project.
 
 Product and/or vendor acknowledgement does not constitute recommendation or endorsement by the National Institute of Standards and Technology. 
 
@@ -8,11 +8,13 @@ https://support.apple.com/guide/deployment/professional-services-services/web[ht
 
 *CIS macOS Benchmark*
 
+"By contributing our secure configuration expertise to the NIST macOS Security Compliance Project, we are supporting our mission in making the connected world a safer place by promoting timely, consistent macOS configuration security best practices which will help people, businesses, and governments better protect themselves against pervasive cyber threats." – Center for Internet Security (CIS)
+
 https://www.cisecurity.org/benchmark/apple_os[https://www.cisecurity.org/benchmark/apple_os]
 
 *Jamf Compliance Reporter*
 
-"By implementing automated monitoring and enforcement of the compliance standards published by the NIST Special Pub 800-219 (macOS Security Compliance Project), Jamf easily helps organizations maintain OS compliance of the latest macOS releases according to industry recognized hardening benchmarks." -- Jamf
+"By implementing automated monitoring and enforcement of the compliance standards published by the NIST Special Publication 800-219 (macOS Security Compliance Project), Jamf easily helps organizations maintain OS compliance of the latest macOS releases according to industry recognized hardening benchmarks." -- Jamf
 
 https://marketplace.jamf.com/details/compliance-reporter/[https://marketplace.jamf.com/details/compliance-reporter/]
 

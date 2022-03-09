@@ -1,24 +1,24 @@
-The following products have contributed or implemented various portions of the macOS Security Compliance Project.
+The following vendors have contributed to or implemented various portions of the macOS Security Compliance Project in their products.
 
 Product and/or vendor acknowledgement does not constitute recommendation or endorsement by the National Institute of Standards and Technology. 
 
-*Apple Professional Services*
+*Apple - Apple Professional Services*
 
 https://support.apple.com/guide/deployment/professional-services-services/web[https://support.apple.com/guide/deployment/professional-services-services/web]
 
-*CIS macOS Benchmark*
+*Center for Internet Security - CIS macOS Benchmark*
 
 "By contributing our secure configuration expertise to the NIST macOS Security Compliance Project, we are supporting our mission in making the connected world a safer place by promoting timely, consistent macOS configuration security best practices which will help people, businesses, and governments better protect themselves against pervasive cyber threats." -- Center for Internet Security (CIS)
 
 https://www.cisecurity.org/benchmark/apple_os[https://www.cisecurity.org/benchmark/apple_os]
 
-*Jamf Compliance Reporter*
+*Jamf - Jamf Compliance Reporter*
 
 "By implementing automated monitoring and enforcement of the compliance standards published by the NIST Special Publication 800-219 (macOS Security Compliance Project), Jamf easily helps organizations maintain OS compliance of the latest macOS releases according to industry recognized hardening benchmarks." -- Jamf
 
 https://marketplace.jamf.com/details/compliance-reporter/[https://marketplace.jamf.com/details/compliance-reporter/]
 
-*Mosyle Business*
+*Mosyle - Mosyle Business*
 
 "macOS hardening & compliance is a foundational requirement for all organizations using Apple as they work to minimize risk. It would take countless labor hours if each company had to dissect the operating system and applications within their environment to achieve this goal. The excellent work by NIST macOS Security compliance project and other trusted standards provide frameworks and methodologies to alleviate the burden of individually identifying each setting and feature’s “safe” configuration. As macOS increases in capabilities with each version, so does the library of controls these frameworks address. These public projects continue to grow in scale and value through the collaborative effort put forth by their authors. We rely on these resources to provide our customers with easy to implement, standards-based security controls for each entity’s hardening and compliance needs." -- Mosyle
 

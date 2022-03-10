@@ -43,3 +43,5 @@ sysprefs_improve_siri_dictation_disable - 800-53r5 CM-7(1) maps to 800-171r2 3.4
 800-171r2.yaml baseline file created in build/800-171r2/baseline/
 Move all of the folders in rules into the custom folder.
 ----
+
+For a compliance framework such as the CIS Controls v8. Column 2 header would be `cis/controls v8` and the same would be used for the `-f` option.

@@ -44,6 +44,8 @@ To add an new rule, follow these steps:
 . Run `generate_baseline.py` to add the new rule to your baseline.
 . Run `generate_guidance.py` against the customized baseline.
 
+*Use Case:*
+
 If you want to include a custom version of rule that still explains the control, but do not want to include a check, result, or fix see below. By adding the `manual` tag to the custom rule will also ensure it does not show up in the compliance script.
 
 .Example Rule (No Check/Result/Fix)
@@ -54,4 +56,3 @@ result: |
 fix: | 
 tag:
     - manual
-----

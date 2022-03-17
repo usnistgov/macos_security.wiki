@@ -32,6 +32,6 @@ https://www.tenable.com[https://www.tenable.com]
 
 *Naval Information Warfare Center (NIWC) Atlantic: SCAP Compliance Checker (SCC)*
 
-"The SCC development team at NIWC Atlantic assisted in developing and troubleshooting SCAP content for the macOS Security Compliance Project. NIWC Atlantic tests the content using SCC daily, and bundles the content released by the macOS Security Compliance Project with SCC to promote security automation on MacOS."
+"The SCC development team at NIWC Atlantic assisted in developing and troubleshooting SCAP content for the macOS Security Compliance Project. NIWC Atlantic tests the content using SCC, and bundles the content released by the macOS Security Compliance Project with SCC to promote security automation on MacOS."
 
 https://www.niwcatlantic.navy.mil/scap/[https://www.niwcatlantic.navy.mil/scap/]

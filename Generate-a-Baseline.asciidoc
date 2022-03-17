@@ -19,6 +19,9 @@ The project provides the following baseline files, located in the `/baselines/` 
 * DISA-STIG `DISA-STIG.yaml`
 * NIST 800-171 `800-171.yaml`
 * CNSSI 1253 `cnssi-1253.yaml`
+* CIS Level 1 `cis_lvl1.yaml`
+* CIS Level 2 `cis_lvl2.yaml` (Contains Level 1)
+* CIS Controls V8 `cisv8.yaml`
 
 If you want to create your own baseline or modify an existing baseline, the `generate-baseline.py` found in the scripts folder will generate a `{baseline}.yaml` file containing all the rules corresponding with the provided tag (baseline). This `{baseline}.yaml` is required to run the `generate-guidance.py` script. 
 

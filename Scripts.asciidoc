@@ -80,14 +80,14 @@ NOTE: If the script is called without any flags it will provide a list of all po
 python3 scripts/generate_baseline.py -k all_rules
 ----
 
-== yaml-to-oval.py
+== generate_oval.py
 
-The YAML to OVAL script creates the OVAL checks required for SCAP generation.
+The generate oval script creates the OVAL checks required for SCAP generation.
 
 [source,bash]
 ----
-python3 scripts/yaml-to-oval.py -h
-usage: yaml-to-oval.py [-h] baseline
+python3 scripts/generate_oval.py -h
+usage: generate_oval.py [-h] baseline
 
 Given a profile, create oval checks.
 
@@ -100,7 +100,7 @@ optional arguments:
 
 *Example:*
 ----
-python3 scripts/yaml-to-oval.py baselines/800-53_moderate.yaml
-Profile YAML: baselines/800-53_moderate.yaml
-Output path: /Users/mscp/src/macos_security/build/800-53_moderate/800-53_moderate.xml
+python3 scripts/generate_oval.py baselines/800-53r5_moderate.yaml
+Profile YAML: baselines/800-53r5_moderate.yaml
+Output path: /Users/mscp/src/macos_security/build/800-53_moderate/800-53r5_moderate.xml
 ----

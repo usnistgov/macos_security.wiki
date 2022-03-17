@@ -28,7 +28,7 @@ If you want to create your own baseline or modify an existing baseline, the `gen
 .*Get a list of available tags*
 [source,bash]
 ----
-➜  macos_security git:(big_sur) ./scripts/generate_baseline.py -l
+➜  macos_security git:(Monterey) ./scripts/generate_baseline.py -l
 800-171
 800-53r4_high
 800-53r4_low
@@ -38,7 +38,13 @@ If you want to create your own baseline or modify an existing baseline, the `gen
 800-53r5_moderate
 800-53r5_privacy
 all_rules
+arm64
+cis_lvl1
+cis_lvl2
+cis_manual
+cisv8
 cnssi-1253
+i386
 inherent
 manual
 n_a

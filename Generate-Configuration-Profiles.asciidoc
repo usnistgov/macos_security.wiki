@@ -31,8 +31,8 @@ Adding the `-H` flag to the `generate-guidance.py` script will generate signed c
 .*Get the Subject Key ID for Signing*
 [source,bash]
 ----
-skid=$(security find-certificate -c "CodeSigning Certificate" -p | openssl asn1parse | awk -F: '/X509v3 Subject Key Identifier/ {getline; print $1}')
-security find-certificate -c "CodeSigning Certificate" -p | openssl asn1parse -strparse $skid | awk -F: '/HEX DUMP/{print $4}'
+skid=$(security find-certificate -c "CodeSigning Certificate Name" -p | openssl asn1parse | awk -F: '/X509v3 Subject Key Identifier/ {getline; print $1}')
+security find-certificate -c "CodeSigning Certificate Name" -p | openssl asn1parse -strparse $skid | awk -F: '/HEX DUMP/{print $4}'
 ----
 
 .*Generate Signed Configuration Profiles*

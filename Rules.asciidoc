@@ -37,7 +37,7 @@ The references include a CCE and a mapping of the security frameworks, guidance,
 The version of macOS for which this rule is validated.
 
 *odv*
-Sets Organization Define Values. If a rule falls under this designation, the odv section will/should be added. At a minimum this field should contain a hint (provides a description when tailoring a baseline) and a default value.
+Sets Organization Define Values. If a rule falls under this designation, the odv section will/should be added. At a minimum this field should contain a hint (provides a description when tailoring a baseline) and a default value which replaces the $ODV variable.
 
 *tags*
 Tags are keywords used to categorize and identify related rules and can be added to or modified as needed. Tags can also be used to make index-based searching of the rules faster and easier.

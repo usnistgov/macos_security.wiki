@@ -36,6 +36,9 @@ The references include a CCE and a mapping of the security frameworks, guidance,
 *macos*
 The version of macOS for which this rule is validated.
 
+*odv*
+The odv field is used to set Organization Define Values. If a rule falls under this designation, the odv section will/should be added. At a minimum this field should contain a hint (provides a description when tailoring a baseline) and a default value.
+
 *tags*
 Tags are keywords used to categorize and identify related rules and can be added to or modified as needed. Tags can also be used to make index-based searching of the rules faster and easier.
 
@@ -46,60 +49,61 @@ The `mobileconfig` and `mobileconfig_info` are related. If `mobileconfig` is set
 == Example:
 
 ----
-id: os_airdrop_disable
-title: "Disable AirDrop"
-discussion:   
-  AirDrop _MUST_ be disabled to prevent file transfers to or from unauthorized devices.
+id: sysprefs_screensaver_timeout_enforce
+title: "Enforce Screen Saver Timeout"
+discussion: |
+  The screen saver timeout _MUST_ be set to $ODV seconds or a shorter length of time. 
   
-  AirDrop allows users to share and receive files from other nearby Apple devices. 
+  This rule ensures that a full session lock is triggered within no more than $ODV seconds of inactivity.
 check: |
   /usr/bin/osascript -l JavaScript << EOS
-  $.NSUserDefaults.alloc.initWithSuiteName('com.apple.applicationaccess')\
-  .objectForKey('allowAirDrop').js
+  function run() {
+    let timeout = ObjC.unwrap($.NSUserDefaults.alloc.initWithSuiteName('com.apple.screensaver')\
+  .objectForKey('idleTime'))
+    if ( timeout <= $ODV ) {
+      return("true")
+    } else {
+      return("false")
+    }
+  }
   EOS
 result:
-  string: "false"
+  string: "true"
 fix: |
   This is implemented by a Configuration Profile.
 references:
   cce:
-    - CCE-90898-8
+    - CCE-91074-5
   cci: 
-    - CCI-000381
+    - CCI-000057
   800-53r5:
-    - AC-3
-    - AC-20
-    - CM-7
-    - CM-7(1)
-  800-53r4:
-    - CM-7
-    - CM-7(1)
-    - AC-3
-    - AC-20
+    - AC-11
+    - IA-11
+  800-53r4: 
+    - AC-11
   srg:
-    - SRG-OS-000095-GPOS-00049
+    - SRG-OS-000029-GPOS-00010
   disa_stig:
-    - APPL-12-002009
+    - APPL-12-000004
   800-171r2:
-    - 3.1.1
-    - 3.1.2
-    - 3.1.16
-    - 3.1.20
-    - 3.4.6
+    - 3.1.10
   cis:
     benchmark:
-      - 2.4.11 (level 1)
+      - 2.3.1 (level 1)
     controls v8:
-      - 4.1
-      - 4.8
-      - 6.7
+      - 4.3
 macOS:
   - "12.0"
+odv: 
+  hint: "Number of seconds."
+  default: 1200
+  stig: 900
+  cis_lvl1: 1200
+  cis_lvl2: 1200
 tags:
-  - 800-53r5_low 
   - 800-53r5_moderate 
   - 800-53r5_high 
-  - 800-53r4_low 
+  - 800-53r5_low 
   - 800-53r4_moderate 
   - 800-53r4_high 
   - 800-171 
@@ -111,6 +115,6 @@ tags:
 severity: "medium"
 mobileconfig: true
 mobileconfig_info:
-  com.apple.applicationaccess:
-    allowAirDrop: false
+  com.apple.screensaver:
+    idleTime: $ODV
 ----

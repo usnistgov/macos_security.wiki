@@ -28,7 +28,7 @@ If you want to create your own baseline or modify an existing baseline, the `gen
 .*Get a list of available tags*
 [source,bash]
 ----
-➜  macos_security git:(Monterey) ./scripts/generate_baseline.py -l
+➜  macos_security git:(monterey) ./scripts/generate_baseline.py -l
 800-171
 800-53r4_high
 800-53r4_low
@@ -57,7 +57,7 @@ supplemental
 .*Generate a new baseline*
 [source,bash]
 ----
-➜  macos_security git:(big_sur) ./scripts/generate_baseline.py -k 800-53r5_moderate
-➜  macos_security git:(big_sur) ls -dn build/baselines/*
+➜  macos_security git:(monterey) ./scripts/generate_baseline.py -k 800-53r5_moderate
+➜  macos_security git:(monterey) ls -dn build/baselines/*
 -rw-r--r--  1 501  20  6350 Jan 19 13:30 build/baselines/800-53r5_moderate.yaml
 ----

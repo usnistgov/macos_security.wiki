@@ -60,10 +60,9 @@ The generate baseline script creates a baseline.yaml which can be used for conte
 [source,bash]
 ----
 python3 scripts/generate_baseline.py -h
-usage: generate_baseline.py [-h] [-c] [-k KEYWORD] [-l]
+usage: generate_baseline.py [-h] [-c] [-k KEYWORD] [-l] [-t]
 
-Given a keyword tag, generate a generic baseline.yaml file containing rules
-with the tag.
+Given a keyword tag, generate a generic baseline.yaml file containing rules with the tag.
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -71,6 +70,7 @@ optional arguments:
   -k KEYWORD, --keyword KEYWORD
                         Keyword tag to collect rules containing the tag.
   -l, --list_tags       List the available keyword tags to search for.
+  -t, --tailor          Customize the baseline to your organizations values.
 ----
 
 NOTE: If the script is called without any flags it will provide a list of all possible keywords.

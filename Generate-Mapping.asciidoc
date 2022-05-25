@@ -27,7 +27,7 @@ By default, the script is designed to map a framework to NIST SP 800-53r5. Addin
 *Generate custom rule files*
 [source,bash]
 ----
-➜  macos_security git:(big_sur) ./scripts/generate_mapping.py ~/Desktop/171-to-53.csv
+➜  macos_security git:(monterey) ./scripts/generate_mapping.py ~/Desktop/171-to-53.csv
 Mapping CSV: /Users/mscp/Desktop/171-to-53.csv
 Source compliance framework: 800-53r5
 auth_pam_login_smartcard_enforce - 800-53r5 IA-2(1) maps to 800-171r2 3.5.3

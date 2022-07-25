@@ -38,5 +38,5 @@ cd macos_security
 
 pip3 install -r requirements.txt --user
 
-bundle install --binstub --path mscp_gems
+bundle install --binstubs --path mscp_gems
 ----

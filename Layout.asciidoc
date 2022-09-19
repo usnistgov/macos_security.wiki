@@ -10,8 +10,6 @@ ifdef::env-github[]
 :warning-caption: :warning:
 endif::[]
 
-IMPORTANT: Never work off the `main` branch, always `git checkout` one of the OS branches.
-
 = Directories
 
 == Layout

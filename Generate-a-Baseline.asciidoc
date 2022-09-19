@@ -23,6 +23,8 @@ The project provides the following baseline files, located in the `/baselines/` 
 * CIS Level 2 `cis_lvl2.yaml` (Contains Level 1)
 * CIS Controls V8 `cisv8.yaml`
 
+IMPORTANT: Never work off the `main` branch, always `git checkout` one of the OS branches.
+
 If you want to create your own baseline or modify an existing baseline, the `generate-baseline.py` found in the scripts folder will generate a `{baseline}.yaml` file containing all the rules corresponding with the provided tag (baseline). This `{baseline}.yaml` is required to run the `generate-guidance.py` script. 
 
 .*Get a list of available tags*

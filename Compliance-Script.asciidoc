@@ -38,7 +38,7 @@ To set an exemption for a rule, `exempt` should be set to true and an `exempt_re
 
 [source,bash]
 ----
-sudo /usr/libexec/PlistBuddy -c "Set :auth_smartcard_enforce:exempt true" /Library/Preferences/org.800-53r5_moderate.audit.plist
+sudo /usr/libexec/PlistBuddy -c "Add :auth_smartcard_enforce:exempt bool true" /Library/Preferences/org.800-53r5_moderate.audit.plist
 sudo /usr/libexec/PlistBuddy -c "Add :auth_smartcard_enforce:exempt_reason string 'Reader Issues'" /Library/Preferences/org.800-53r5_moderate.audit.plist
 
 /usr/libexec/PlistBuddy -c "Print auth_smartcard_enforce" /Library/Preferences/org.800-53r5_moderate.audit.plist

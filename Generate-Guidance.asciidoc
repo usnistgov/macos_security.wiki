@@ -12,6 +12,8 @@ endif::[]
 
 To generate the guidance files (AsciiDoc, HTML, and PDF) run the `generate-guidance.py` script and point it to either one of the built-in `baseline.yaml` files or a custom `baseline.yaml` file created by the `generate-baseline.py` script.
 
+IMPORTANT: Never work off the `main` branch, always `git checkout` one of the OS branches.
+
 .*Built-in Baseline*
 [source,bash]
 ----

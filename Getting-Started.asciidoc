@@ -40,3 +40,5 @@ pip3 install -r requirements.txt --user
 
 bundle install --binstubs --path mscp_gems
 ----
+
+IMPORTANT: Never work off the `main` branch, always `git checkout` one of the OS branches.

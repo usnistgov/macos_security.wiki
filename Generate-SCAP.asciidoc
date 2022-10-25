@@ -43,3 +43,22 @@ stig
 ----
 This would generate an XCCDF document in the `build` folder for just the stig baseline.
 
+
+## SCAP References
+
+link:https://csrc.nist.gov/projects/security-content-automation-protocol/scap-releases/scap-1-3[Security Content Automation Protocol (SCAP) 1.3]
+
+That page has links to most of the SCAP-related normative documents.
+
+An SCAP data stream (typically) consists of several XML documents knit together in a containing XML document.
+The component documents are
+- An XCCDF document
+- An OVAL document referenced by the XCCDF document
+- An OCIL document referenced by the XCCDF document
+- A CPE dictionary document referenced by the XCCDF document
+- An OVAL document referenced by the CPE dictionary document
+
+link:https://csrc.nist.gov/publications/detail/sp/800-70/rev-4/final[National Checklist Program for IT Products Guidelines for Checklist Users and Developers]
+
+link:https://nvd.nist.gov/ncp/repository[National Checklist Program Repository]
+

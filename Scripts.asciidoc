@@ -80,27 +80,28 @@ NOTE: If the script is called without any flags it will provide a list of all po
 python3 scripts/generate_baseline.py -k all_rules
 ----
 
-== generate_oval.py
+== generate_scap.py
 
 The generate oval script creates the OVAL checks required for SCAP generation.
 
 [source,bash]
 ----
-python3 scripts/generate_oval.py -h
-usage: generate_oval.py [-h] baseline
+usage: generate_scap.py [-h] [-x] [-o] [-l] [-b BASELINE]
 
-Given a profile, create oval checks.
-
-positional arguments:
-  baseline    Baseline YAML file used to create the oval.
+Easily generate xccdf, oval, or scap datastream. If no option is defined, it will generate an scap datastream file.
 
 optional arguments:
-  -h, --help  show this help message and exit
+  -h, --help            show this help message and exit
+  -x, --xccdf           Generate an xccdf file.
+  -o, --oval            Generate an oval file of the checks.
+  -l, --list_tags       List the available keyword tags to search for.
+  -b BASELINE, --baseline BASELINE
+                        Choose a baseline to generate an xml file for, if none is specified it will generate for every rule found.
 ----
 
 *Example:*
 ----
-python3 scripts/generate_oval.py baselines/800-53r5_moderate.yaml
-Profile YAML: baselines/800-53r5_moderate.yaml
-Output path: /Users/mscp/src/macos_security/build/800-53_moderate/800-53r5_moderate.xml
+git checkout monterey
+python3 scripts/generate_scap.py
+builds an SCAP 1.3 document in build/macOS_12.0_Security_Compliance_Benchmark-Revision_3.xml 
 ----

@@ -21,7 +21,6 @@
   * https://github.com/usnistgov/macos_security/wiki/Rules[*Rules*]
   * https://github.com/usnistgov/macos_security/wiki/Sections[*Sections*]
   * https://github.com/usnistgov/macos_security/wiki/Scripts[*Scripts*]
-  * https://github.com/usnistgov/macos_security/wiki/SCAP-Content-Generation[*SCAP-Content-Generation*]
 
 == More Information
 

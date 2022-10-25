@@ -11,6 +11,7 @@
 * https://github.com/usnistgov/macos_security/wiki/Compliance-Script[*Compliance Script*]
 * https://github.com/usnistgov/macos_security/wiki/Customization[*Customization*]
 * https://github.com/usnistgov/macos_security/wiki/Generate-Mapping[*Generate Mapping*]
+* https://github.com/usnistgov/macos_security/wiki/Generate-SCAP[*Generate SCAP*]
 
 == Repository
 

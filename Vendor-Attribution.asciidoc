@@ -35,3 +35,9 @@ https://www.tenable.com[https://www.tenable.com]
 "The SCC development team at NIWC Atlantic assisted in developing and troubleshooting SCAP content for the macOS Security Compliance Project. NIWC Atlantic tests the content using SCC, and bundles the content released by the macOS Security Compliance Project with SCC to promote security automation on MacOS."
 
 https://www.niwcatlantic.navy.mil/scap/[https://www.niwcatlantic.navy.mil/scap/]
+
+*Qumulos*
+
+"Qmulos Apple Compliance leverages the NIST macOS Security Compliance Project to bring secure configuration assessment data to our flagship product Q-Compliance, which is built on top of the leading big data platform, Splunk. Qmulos products provide the ability to continuously assess in near real-time and report against multiple frameworks like NIST 800-53, CMMC, CIS and many more. We are the only platform enabling Converged Continuous Compliance® enterprise wide."
+
+https://www.qmulos.com/qmulos-apple-compliance-enterprise-compliance-scanning-for-macos/

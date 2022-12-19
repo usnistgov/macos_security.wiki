@@ -38,7 +38,7 @@ https://www.tenable.com[https://www.tenable.com]
 
 https://www.niwcatlantic.navy.mil/scap/[https://www.niwcatlantic.navy.mil/scap/]
 
-*Qumulos*
+*Qmulos*
 
 "Qmulos Apple Compliance leverages the NIST macOS Security Compliance Project to bring secure configuration assessment data to our flagship product Q-Compliance, which is built on top of the leading big data platform, Splunk. Qmulos products provide the ability to continuously assess in near real-time and report against multiple frameworks like NIST 800-53, CMMC, CIS and many more. We are the only platform enabling Converged Continuous Compliance® enterprise wide."
 

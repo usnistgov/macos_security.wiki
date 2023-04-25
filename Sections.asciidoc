@@ -34,6 +34,7 @@ The description of each section as it would appear in the guide.
 . permanent
 . srg
 . supplemental
+. system_settings
 . systempreferences
 ----
 

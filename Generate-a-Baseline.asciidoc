@@ -18,7 +18,6 @@ The project provides the following baseline files, located in the `/baselines/` 
 ** Low `800-53r5_low.yaml`
 * DISA-STIG `DISA-STIG.yaml`
 * NIST 800-171 `800-171.yaml`
-* CNSSI 1253 `cnssi-1253.yaml`
 * CIS Level 1 `cis_lvl1.yaml`
 * CIS Level 2 `cis_lvl2.yaml` (Contains Level 1)
 * CIS Controls V8 `cisv8.yaml`
@@ -30,7 +29,7 @@ If you want to create your own baseline or modify an existing baseline, the `gen
 .*Get a list of available tags*
 [source,bash]
 ----
-➜  macos_security git:(monterey) ./scripts/generate_baseline.py -l
+➜  macos_security git:(ventura) ./scripts/generate_baseline.py -l
 800-171
 800-53r4_high
 800-53r4_low
@@ -45,7 +44,6 @@ cis_lvl1
 cis_lvl2
 cis_manual
 cisv8
-cnssi-1253
 i386
 inherent
 manual
@@ -59,7 +57,7 @@ supplemental
 .*Generate a new baseline*
 [source,bash]
 ----
-➜  macos_security git:(monterey) ./scripts/generate_baseline.py -k 800-53r5_moderate
-➜  macos_security git:(monterey) ls -dn build/baselines/*
+➜  macos_security git:(ventura) ./scripts/generate_baseline.py -k 800-53r5_moderate
+➜  macos_security git:(ventura) ls -dn build/baselines/*
 -rw-r--r--  1 501  20  6350 Jan 19 13:30 build/baselines/800-53r5_moderate.yaml
 ----

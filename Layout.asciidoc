@@ -33,7 +33,6 @@ The baselines directory contains the defined baseline files for:
 
 * Low, Moderate, and High baselines from NIST SP 800-53 rev5
 * NIST SP 800-171 Rev2
-* CNSSI-1253
 * DISA STIG
 * CIS Level 1 & 2
 * CIS Controls Version 8

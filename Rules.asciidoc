@@ -49,7 +49,7 @@ The `mobileconfig` and `mobileconfig_info` are related. If `mobileconfig` is set
 == Example:
 
 ----
-id: sysprefs_screensaver_timeout_enforce
+id: system_settings_screensaver_timeout_enforce
 title: "Enforce Screen Saver Timeout"
 discussion: |
   The screen saver timeout _MUST_ be set to $ODV seconds or a shorter length of time. 
@@ -73,31 +73,30 @@ fix: |
   This is implemented by a Configuration Profile.
 references:
   cce:
-    - CCE-91074-5
+    - CCE-91975-3
   cci: 
-    - CCI-000057
+    - N/A
   800-53r5:
     - AC-11
     - IA-11
   800-53r4: 
     - AC-11
   srg:
-    - SRG-OS-000029-GPOS-00010
+    - N/A
   disa_stig:
-    - APPL-12-000004
+    - N/A
   800-171r2:
     - 3.1.10
   cis:
     benchmark:
-      - 2.3.1 (level 1)
+      - 2.10.1 (level 1)
     controls v8:
       - 4.3
 macOS:
-  - "12.0"
+  - "13.0"
 odv: 
   hint: "Number of seconds."
-  default: 1200
-  stig: 900
+  recommended: 1200
   cis_lvl1: 1200
   cis_lvl2: 1200
 tags:
@@ -107,11 +106,9 @@ tags:
   - 800-53r4_moderate 
   - 800-53r4_high 
   - 800-171 
-  - cnssi-1253
   - cis_lvl1
   - cis_lvl2
   - cisv8
-  - stig
 severity: "medium"
 mobileconfig: true
 mobileconfig_info:

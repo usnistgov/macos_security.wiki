@@ -24,7 +24,7 @@ Documents can be generated for just a specific baseline using the `-b` argument.
 .*Built-in Baseline*
 [source,bash]
 ----
-➜  macos_security git:(monterey) ./scripts/generate_scap.py
+➜  macos_security git:(ventura) ./scripts/generate_scap.py
 ./scripts/generate_scap.py -l 
 800-171
 800-53r4_high
@@ -39,7 +39,7 @@ cis_lvl2
 cisv8
 cnssi-1253
 stig
-➜  macos_security git:(monterey) ./scripts/generate_scap.py -b stig -x
+➜  macos_security git:(ventura) ./scripts/generate_scap.py -b stig -x
 ----
 This would generate an XCCDF document in the `build` folder for just the stig baseline.
 

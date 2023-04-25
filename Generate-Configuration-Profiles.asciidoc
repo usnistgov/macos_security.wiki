@@ -23,7 +23,7 @@ mobileconfig_info:
 .*Generate Unsigned Configuration Profiles*
 [source,bash]
 ----
-➜  macos_security git:(big_sur) ./scripts/generate_guidance.py -p build/baselines/800-53r4_moderate.yaml
+➜  macos_security git:(ventura) ./scripts/generate_guidance.py -p build/baselines/800-53r5_moderate.yaml
 ----
 
 Adding the `-H` flag to the `generate-guidance.py` script will generate signed configuration profiles as well as unsigned for viewing. In order to sign the profiles, the certificate subject key ID and not the SHA-1 hash of the code signing certificate must be provided.
@@ -38,5 +38,5 @@ security find-certificate -c "CodeSigning Certificate Name" -p | openssl asn1par
 .*Generate Signed Configuration Profiles*
 [source,bash]
 ----
-➜  macos_security git:(big_sur) ./scripts/generate_guidance.py -p -H <HASHVALUE> build/baselines/800-53r4_moderate.yaml
+➜  macos_security git:(ventura) ./scripts/generate_guidance.py -p -H <HASHVALUE> build/baselines/800-53r5_moderate.yaml
 ----

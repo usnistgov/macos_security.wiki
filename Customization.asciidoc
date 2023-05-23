@@ -10,7 +10,7 @@ ifdef::env-github[]
 :warning-caption: :warning:
 endif::[]
 
-The project supports modifying existing rules and adding new rules to a baseline, to meet an organizations requirements. For existing rules, only the fields that are being customized need to remain — this ensures that your custom rules will continue working as the project is updated (including updates to meet the needs of future OS releases).
+The project supports modifying existing rules and adding new rules to a baseline, to meet an organizations requirements. For existing rules, only the fields that are being customized need to remain — this ensures that your custom rules will continue working as the project is updated (including updates to meet the needs of future OS releases). Where https://github.com/usnistgov/macos_security/wiki/Tailoring[tailoring] is used to select which rules to include in a benchmark, customizing is modifying the rules themselves.
 
 To modify an existing rule do the following:
 
@@ -22,8 +22,6 @@ To modify an existing rule do the following:
 .Example (Configure macOS to Use an Authorized Time Server)
 [source,YAML]
 ----
-result:
- string: "time.company.com"
 references:
  custom:
    MSCP:
@@ -32,9 +30,6 @@ references:
      - https://developer.apple.com/documentation/devicemanagement/timeserver
    Remediation Tool:
      - MDM
-mobileconfig_info:
-  com.apple.MCX:
-    timeServer: "time.company.com"
 ----
 
 To add an new rule, follow these steps:

@@ -47,8 +47,8 @@ If a rule contains an ODV, you will be prompted to assign a value that meets you
 
 [source,bash]
 ----
-Number of seconds.
-Enter the ODV for "system_settings_screensaver_timeout_enforce" or press Enter for the recommended value (1200):
+Number of failed attempts.
+Enter the ODV for "pwpolicy_account_lockout_enforce" or press Enter for the recommended value (3):
 ----
 
 After the tailoring process is completed, a new yaml file will be created in `build/baselines` and custom rules containing their ODV values will be created in `custom/rules/`. Now you can run the generate guidance script against that tailored benchmark.

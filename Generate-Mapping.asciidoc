@@ -25,7 +25,7 @@ The generate mapping script allows you to quickly create custom rules and baseli
 By default, the script is designed to map a framework to NIST SP 800-53r5. Adding `-f` allows you to map to another supported framework.
 
 *Generate custom rule files*
-[source,bash]
+[source]
 ----
 ➜  macos_security git:(ventura) ./scripts/generate_mapping.py ~/Desktop/171-to-53.csv
 Mapping CSV: /Users/mscp/Desktop/171-to-53.csv

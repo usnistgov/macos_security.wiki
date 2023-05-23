@@ -24,7 +24,7 @@ Running the generate_baseline script with the new `-t` argument will step you th
 * Author's Name
 * Organization
 
-[source,bash]
+[source]
 ----
 ➜  macos_security git:(ventura) ./scripts/generate_baseline.py -k 800-53r5_moderate -t
 Enter a name for your tailored benchmark or press Enter for the default value (800-53r5_moderate): MyOrgs_Benchmark
@@ -36,7 +36,7 @@ You will be prompted to include each rule, and for those with specific organizat
 
 Once completed, you will be prompted whether or not to include each rule in your benchmark. 
 
-[source,bash]
+[source]
 ----
 Would you like to include the rule for "audit_acls_files_configure" in your benchmark? [Y/n/all/?]:
 ----
@@ -45,7 +45,7 @@ NOTE: The `?` option with display additional details about the rule, to help an 
 
 If a rule contains an ODV, you will be prompted to assign a value that meets your organization's requirements.   
 
-[source,bash]
+[source]
 ----
 Number of failed attempts.
 Enter the ODV for "pwpolicy_account_lockout_enforce" or press Enter for the recommended value (3):
@@ -53,7 +53,7 @@ Enter the ODV for "pwpolicy_account_lockout_enforce" or press Enter for the reco
 
 After the tailoring process is completed, a new yaml file will be created in `build/baselines` and custom rules containing their ODV values will be created in `custom/rules/`. Now you can run the generate guidance script against that tailored benchmark.
 
-[source,bash]
+[source]
 ----
 ./scripts/generate_guidance.py build/baselines/MyOrgs_Benchmark.yaml -p -s -x
 ----

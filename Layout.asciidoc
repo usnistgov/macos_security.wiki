@@ -31,11 +31,13 @@ templates/  ---> AsciiDoc templates
 === baselines
 The baselines directory contains the defined baseline files for:
 
-* Low, Moderate, and High baselines from NIST SP 800-53 rev5
+* NIST SP 800-53 rev5 Low, Moderate, and High
 * NIST SP 800-171 Rev2
 * DISA STIG
 * CIS Level 1 & 2
 * CIS Controls Version 8
+* CMMC Level 1 & 2
+* CNSSI 1253 Low, Moderate, and High
 * A baseline for all the rules in this repository
 
 === build
@@ -58,7 +60,7 @@ The rules directory includes the following categories of control settings for co
 * os - rules to configure the operating system that are not defined within other categories of the rules directory.
 * pwpolicy - configuration and enforcement of password policy.
 * supplemental - additional information to support the guidance provided by the baselines. 
-* sysprefs - configuration and enforcement of settings controlled within the System Preferences application.
+* system_settings (sysprefs on macOS Monterey and older) - configuration and enforcement of settings controlled within the System Settings/System Preferences application.
 
 === SCAP
 The SCAP directory is where required Extensible Stylesheet Language Transformations(XSL) files are stored, along with the CPE oval and definition, and scripts to generate an SCAP document.

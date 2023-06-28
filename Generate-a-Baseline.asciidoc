@@ -21,6 +21,13 @@ The project provides the following baseline files, located in the `/baselines/` 
 * CIS Level 1 `cis_lvl1.yaml`
 * CIS Level 2 `cis_lvl2.yaml` (Contains Level 1)
 * CIS Controls V8 `cisv8.yaml`
+* CMMC Level 1 `cmmc_lvl1.yaml` (_Ventura only_)
+* CMMC Level 2 `cmmc_lvl2.yaml` (_Ventura only_)
+* CNSSI 1254
+** High `cnssi-1254_high.yaml` (_Ventura only_)
+** Moderate `cnssi-1254_moderate.yaml` (_Ventura only_)
+** Low `cnssi-1254_low.yaml` (_Ventura only_)
+
 
 IMPORTANT: Never work off the `main` branch, always `git checkout` one of the OS branches.
 
@@ -42,8 +49,12 @@ all_rules
 arm64
 cis_lvl1
 cis_lvl2
-cis_manual
 cisv8
+cmmc_lvl1
+cmmc_lvl2
+cnssi-1253_high
+cnssi-1253_low
+cnssi-1253_moderate
 i386
 inherent
 manual

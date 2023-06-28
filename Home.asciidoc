@@ -25,6 +25,8 @@ The project currently supports the following US Federal published guides:
 * DISA STIG (https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apple_macOS_12_V1R1_STIG.zip)
 * CIS Benchmarks (https://www.cisecurity.org/benchmark/apple_os)
 * CIS Critical Security Controls Version 8 (https://www.cisecurity.org/controls/v8/)
+* CMMC 2.0 (https://dodcio.defense.gov/CMMC/)
+* CNSSI-1253 (https://www.dcsa.mil/portals/91/documents/ctp/nao/CNSSI_No1253.pdf)
 
 *Development Team*: This effort is a joint project of federal operational IT Security staff and macOS Administrators and is published as a collaboration of: National Institute of Standards and Technology (NIST) (https://www.nist.gov), National Aeronautics and Space Administration (NASA) (https://www.nasa.gov), Defense Information Systems Agency (DISA) (https://www.disa.mil), and Los Alamos National Lab (LANL) (https://www.lanl.gov).  
 

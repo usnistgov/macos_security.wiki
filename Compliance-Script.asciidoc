@@ -55,7 +55,7 @@ The `{baseline}_compliance.sh` script can run interactively or with the --check/
 
 [source]
 ----
-sudo ./build/800-53_moderate/800-53r5_moderate_compliance.sh
+sudo ./build/800-53r5_moderate/800-53r5_moderate_compliance.sh
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
         M A I N - M E N U

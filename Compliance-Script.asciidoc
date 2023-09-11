@@ -32,24 +32,7 @@ drwxr-xr-x  3 501  20       96 Jan 19 15:23 build/800-53r5_moderate/preferences
 -rw-r--r--  1 501  20  13688 Jan 19 15:23 build/800-53r5_moderate/preferences/org.800-53r5_moderate.audit.plist
 ----
 
-When generating the compliance script a `org.{baseline}.audit.plist` will be created. The `org.{baseline}.audit.plist` is used to set an exemption to rules that users in your organization have approval for, so compliance checks can succeed without findings. It can either exist in `/Library/Preferences/org.{baseline}.audit.plist` or applied via a custom configuration profile.
-
-To set an exemption for a rule, `exempt` should be set to true and an `exempt_reason` should be added. To set an exemption for `auth_smartcard_enforce` the rule, run the following:
-
-[source]
-----
-sudo /usr/libexec/PlistBuddy -c "Add :auth_smartcard_enforce:exempt bool true" /Library/Preferences/org.800-53r5_moderate.audit.plist
-sudo /usr/libexec/PlistBuddy -c "Add :auth_smartcard_enforce:exempt_reason string 'Reader Issues'" /Library/Preferences/org.800-53r5_moderate.audit.plist
-
-/usr/libexec/PlistBuddy -c "Print auth_smartcard_enforce" /Library/Preferences/org.800-53r5_moderate.audit.plist
-Dict {
-    finding = false
-    exempt = true
-    exempt_reason = Reader Issues
-}
-----
-
-NOTE: If `org.{baseline}.audit.plist` is not set, the script will default `exempt` to false.
+When generating the compliance script a `org.{baseline}.audit.plist` will be created. This file represents the structure of how exemptions can be implemented. See the section on https://github.com/usnistgov/macos_security/wiki/exemptions[Exemptions] for more information.
 
 The `{baseline}_compliance.sh` script can run interactively or with the --check/--fix/--cfc flags. To run the script interactively run the following command:
 

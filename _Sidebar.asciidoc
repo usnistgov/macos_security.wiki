@@ -10,6 +10,7 @@
 * https://github.com/usnistgov/macos_security/wiki/Generate-Guidance[*Generate Guidance*]
 * https://github.com/usnistgov/macos_security/wiki/Generate-Configuration-Profiles[*Generate Configuration Profiles*]
 * https://github.com/usnistgov/macos_security/wiki/Compliance-Script[*Compliance Script*]
+** https://github.com/usnistgov/macos_security/wiki/Exemptions[*Exemptions*]
 * https://github.com/usnistgov/macos_security/wiki/Customization[*Customization*]
 * https://github.com/usnistgov/macos_security/wiki/Generate-Mapping[*Generate Mapping*]
 * https://github.com/usnistgov/macos_security/wiki/Generate-SCAP[*Generate SCAP*]
@@ -25,6 +26,7 @@
 
 == More Information
 
+* https://github.com/usnistgov/macos_security/wiki/Resources[*mSCP Resources*]
 * https://github.com/usnistgov/macos_security/wiki/Contributing[*Contributing*]
 * https://github.com/usnistgov/macos_security/wiki/Vendor-Attribution[*Vendor Attribution*]
 * https://github.com/usnistgov/macos_security/wiki/FAQ[*FAQ*]

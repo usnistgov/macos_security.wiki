@@ -22,7 +22,7 @@ The project currently supports the following US Federal published guides:
 ** FISMA Moderate
 ** FISMA Low
 * NIST 800-171 (https://csrc.nist.gov/publications/detail/sp/800-171/rev-2/final)
-* DISA STIG (https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_Apple_macOS_12_V1R1_STIG.zip)
+* DISA STIG (https://public.cyber.mil/stigs/downloads/)
 * CIS Benchmarks (https://www.cisecurity.org/benchmark/apple_os)
 * CIS Critical Security Controls Version 8 (https://www.cisecurity.org/controls/v8/)
 * CMMC 2.0 (https://dodcio.defense.gov/CMMC/)

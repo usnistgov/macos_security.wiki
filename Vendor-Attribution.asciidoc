@@ -46,6 +46,6 @@ https://www.qmulos.com/qmulos-apple-compliance-enterprise-compliance-scanning-fo
 
 *Addigy*
 
-"Collaborating with the macOS Security Project, Addigy facilitates a seamless approach to implementing, monitoring, and enforcing the most recent CIS and NIST benchmarks. We ardently advocate for the notion that simplifying the journey toward device compliance is crucial in bolstering global security and mitigating cyber threats."
+"Using the macOS Security Compliance Project, Addigy facilitates a seamless approach to implementing, monitoring, and enforcing the most recent CIS and NIST benchmarks. We ardently advocate for the notion that simplifying the journey toward device compliance is crucial in bolstering global security and mitigating cyber threats."
 
 https://support.addigy.com/hc/en-us/articles/11443879062931

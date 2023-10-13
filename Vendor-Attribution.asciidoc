@@ -43,3 +43,9 @@ https://www.niwcatlantic.navy.mil/scap/[https://www.niwcatlantic.navy.mil/scap/]
 "Qmulos Apple Compliance leverages the NIST macOS Security Compliance Project to bring secure configuration assessment data to our flagship product Q-Compliance, which is built on top of the leading big data platform, Splunk. Qmulos products provide the ability to continuously assess in near real-time and report against multiple frameworks like NIST 800-53, CMMC, CIS and many more. We are the only platform enabling Converged Continuous Compliance® enterprise wide."
 
 https://www.qmulos.com/qmulos-apple-compliance-enterprise-compliance-scanning-for-macos/
+
+*Addigy*
+
+"Collaborating with the macOS Security Project, Addigy facilitates a seamless approach to implementing, monitoring, and enforcing the most recent CIS and NIST benchmarks. We ardently advocate for the notion that simplifying the journey toward device compliance is crucial in bolstering global security and mitigating cyber threats."
+
+https://support.addigy.com/hc/en-us/articles/11443879062931

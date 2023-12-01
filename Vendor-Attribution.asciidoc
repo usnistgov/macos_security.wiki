@@ -12,11 +12,9 @@ https://support.apple.com/guide/deployment/professional-services-services/web[ht
 
 https://www.cisecurity.org/benchmark/apple_os[https://www.cisecurity.org/benchmark/apple_os]
 
-*Jamf - Jamf Compliance Reporter*
+*Jamf - Jamf Compliance Editor*
 
 "By implementing automated monitoring and enforcement of the compliance standards published by the NIST Special Publication 800-219 (macOS Security Compliance Project), Jamf easily helps organizations maintain OS compliance of the latest macOS releases according to industry recognized hardening benchmarks." -- Jamf
-
-https://marketplace.jamf.com/details/compliance-reporter/[https://marketplace.jamf.com/details/compliance-reporter/]
 
 https://trusted.jamf.com/docs/establishing-compliance-baselines[https://trusted.jamf.com/docs/establishing-compliance-baselines]
 

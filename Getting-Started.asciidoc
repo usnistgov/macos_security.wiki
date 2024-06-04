@@ -37,7 +37,7 @@ git clone https://github.com/usnistgov/macos_security.git
 cd macos_security
 
 # always git checkout one of the OS branches
-git checkout ventura
+git checkout sonoma
 
 pip3 install -r requirements.txt --user
 

@@ -15,18 +15,25 @@ Rationale for this project:
 [NOTE]
 This project is a programmatic approach to security policy and can produce output content to be used IN CONJUNCTION with management and security tools to achieve compliance.
 
-The project currently supports the following US Federal published guides:
+The project includes guidance from the following publications, sourced from various government agencies:
 
 * NIST 800-53 (https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
 ** FISMA High
 ** FISMA Moderate
 ** FISMA Low
-* NIST 800-171 (https://csrc.nist.gov/publications/detail/sp/800-171/rev-2/final)
+* NIST 800-171 (https://csrc.nist.gov/pubs/sp/800/171/r3/final)
 * DISA STIG (https://public.cyber.mil/stigs/downloads/)
-* CIS Benchmarks (https://www.cisecurity.org/benchmark/apple_os)
-* CIS Critical Security Controls Version 8 (https://www.cisecurity.org/controls/v8/)
 * CMMC 2.0 (https://dodcio.defense.gov/CMMC/)
 * CNSSI-1253 (https://www.dcsa.mil/portals/91/documents/ctp/nao/CNSSI_No1253.pdf)
+* indigo (https://www.bsi.bund.de/EN/Themen/Oeffentliche-Verwaltung/Zulassung/mobile_Kommunikation/mobileKommunikation_node.html#doc919528bodyText2)
+** indigo Base (iOS Only)
+** indigo High (iOS Only)
+
+Non-governmental organizations may use other standards. For example, the Center for Internet Security (CIS) is a nonprofit that publishes its benchmarks. The following CIS projects are supported by the project: 
+
+* CIS Benchmarks (https://www.cisecurity.org/benchmark)
+* CIS Critical Security Controls Version 8 (https://www.cisecurity.org/controls/v8/)
+
 
 *Development Team*: This effort is a joint project of federal operational IT Security staff and macOS Administrators and is published as a collaboration of: National Institute of Standards and Technology (NIST) (https://www.nist.gov), National Aeronautics and Space Administration (NASA) (https://www.nasa.gov), Defense Information Systems Agency (DISA) (https://www.disa.mil), and Los Alamos National Lab (LANL) (https://www.lanl.gov).  
 

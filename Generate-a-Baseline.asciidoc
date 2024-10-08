@@ -13,20 +13,36 @@ endif::[]
 The project provides the following baseline files, located in the `/baselines/` folder:
 
 * NIST 800-53
-** High `800-53r5_high.yaml`
-** Moderate `800-53r5_moderate.yaml`
-** Low `800-53r5_low.yaml`
-* DISA-STIG `DISA-STIG.yaml`
+** macOS, iOS/iPadOS, and visionOS
+*** High `800-53r5_high.yaml`
+*** Moderate `800-53r5_moderate.yaml`
+*** Low `800-53r5_low.yaml`
+* DISA-STIG
+** macOS
+*** `DISA-STIG.yaml`
+** iOS/iPadOS
+*** iOS STIG `ios_stig.yaml`
+*** iOS STIG BYOAD `ios_stig_byoad.yaml`
 * NIST 800-171 `800-171.yaml`
-* CIS Level 1 `cis_lvl1.yaml`
-* CIS Level 2 `cis_lvl2.yaml` (Contains Level 1)
+* CIS
+** macOS
+*** CIS Level 1 `cis_lvl1.yaml`
+*** CIS Level 2 `cis_lvl2.yaml` (Contains Level 1)
+** iOS/iPadOS
+*** CIS Level 1 BYOD `cis_lvl1_byod.yaml`
+*** CIS Level 2 BYOD `cis_lvl2_byod.yaml`
+*** CIS Level 1 Enterprise `cis_lvl1_enterprise.yaml`
+*** CIS Level 2 Enterprise `cis_lvl1_enterprise.yaml`
 * CIS Controls V8 `cisv8.yaml`
 * CMMC Level 1 `cmmc_lvl1.yaml` 
 * CMMC Level 2 `cmmc_lvl2.yaml` 
 * CNSSI 1254
 ** High `cnssi-1254_high.yaml` 
 ** Moderate `cnssi-1254_moderate.yaml`
-** Low `cnssi-1254_low.yaml` 
+** Low `cnssi-1254_low.yaml`
+* indigo (iOS Only)
+** Base `indigo_base.yaml`
+** High `indigo_high.yaml`
 
 
 IMPORTANT: Never work off the `main` branch, always `git checkout` one of the OS branches.

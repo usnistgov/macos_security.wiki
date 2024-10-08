@@ -24,7 +24,7 @@ Documents can be generated for just a specific baseline using the `-b` argument.
 .*Built-in Baseline*
 [source,bash]
 ----
-➜  macos_security git:(ventura) ./scripts/generate_scap.py
+➜  macos_security git:(sequoia) ./scripts/generate_scap.py
 ./scripts/generate_scap.py -l 
 800-171
 800-53r4_high

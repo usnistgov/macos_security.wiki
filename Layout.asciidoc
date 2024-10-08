@@ -38,6 +38,7 @@ The baselines directory contains the defined baseline files for:
 * CIS Controls Version 8
 * CMMC Level 1 & 2
 * CNSSI 1253 Low, Moderate, and High
+* indigo Base & High
 * A baseline for all the rules in this repository
 
 === build

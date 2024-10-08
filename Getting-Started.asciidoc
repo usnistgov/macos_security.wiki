@@ -37,7 +37,7 @@ git clone https://github.com/usnistgov/macos_security.git
 cd macos_security
 
 # always git checkout one of the OS branches
-git checkout sonoma
+git checkout sequoia
 
 pip3 install -r requirements.txt --user
 

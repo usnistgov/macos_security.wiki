@@ -26,7 +26,7 @@ Running the generate_baseline script with the new `-t` argument will step you th
 
 [source]
 ----
-➜  macos_security git:(ventura) ./scripts/generate_baseline.py -k 800-53r5_moderate -t
+➜  macos_security git:(sequoia) ./scripts/generate_baseline.py -k 800-53r5_moderate -t
 Enter a name for your tailored benchmark or press Enter for the default value (800-53r5_moderate): MyOrgs_Benchmark
 Enter your name: Allen Golbig
 Enter your organization: MyOrg

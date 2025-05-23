@@ -1,19 +1,6 @@
-:idprefix:
-:idseparator: - 
-ifndef::env-github[:icons: font]
-ifdef::env-github[]
-:status:
-:caution-caption: :fire:
-:important-caption: :exclamation:
-:note-caption: :paperclip:
-:tip-caption: :bulb:
-:warning-caption: :warning:
-endif::[]
-
 Adding the `-s` flag to the `generate-guidance.py` script will generate a compliance script, which can be used to check/fix a system.
 
-[source]
-----
+```
 ➜  macos_security git:(sequoia) ./scripts/generate_guidance.py -s baselines/800-53r5_moderate.yaml
 Profile YAML: baselines/800-53r5_moderate.yaml
 Output path: /Users/mscp/src/macos_security/build/800-53r5_moderate/800-53r5_moderate.adoc
@@ -30,14 +17,13 @@ Generating PDF file from AsciiDoc...
 drwxr-xr-x  3 501  20       96 Jan 19 15:23 build/800-53r5_moderate/preferences
 ➜  macos_security git:(sequoia) ✗ ls -dn build/800-53r5_moderate/preferences/*
 -rw-r--r--  1 501  20  13688 Jan 19 15:23 build/800-53r5_moderate/preferences/org.800-53r5_moderate.audit.plist
-----
+```
 
-When generating the compliance script a `org.{baseline}.audit.plist` will be created. This file represents the structure of how exemptions can be implemented. See the section on https://github.com/usnistgov/macos_security/wiki/exemptions[Exemptions] for more information.
+When generating the compliance script a `org.{baseline}.audit.plist` will be created. This file represents the structure of how exemptions can be implemented. See the section on [Exemptions](https://github.com/usnistgov/macos_security/wiki/exemptions) for more information.
 
 The `{baseline}_compliance.sh` script can run interactively or with the --check/--fix/--cfc flags. To run the script interactively run the following command:
 
-[source]
-----
+```bash
 sudo ./build/800-53r5_moderate/800-53r5_moderate_compliance.sh
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -51,22 +37,25 @@ Last compliance scan: No scans have been run
 3. Run Commands to remediate non-compliant settings
 4. Exit
 Enter choice [ 1 - 4 ]
-----
+```
 
-NOTE: The `--cfc` flag will trigger a check/fix/check when running the compliance script.
+> [!NOTE]
+> The `--cfc` flag will trigger a check/fix/check when running the compliance script.
 
 After running the script the results are written to `/Library/Preferences/org.{baseline}.audit.plist` and `/Library/Logs/{baseline}_baseline.log`.
 
-NOTE: In order for the script to run commands to remediate non-compliant settings, a successful compliance scan must be run first.
+> [!NOTE]
+> In order for the script to run commands to remediate non-compliant settings, a successful compliance scan must be run first.
 
-.*800-53r5_moderate_baseline.log*
-[source]
-----
+**800-53r5_moderate_baseline.log**
+
+```
 Thu Jan 21 15:09:41 UTC 2021 auth_pam_login_smartcard_enforce passed (Result: 2, Expected: {integer: 2})
 Thu Jan 21 15:09:41 UTC 2021 auth_smartcard_allow passed (Result: 1, Expected: {integer: 1})
 Thu Jan 21 15:09:41 UTC 2021 auth_pam_sudo_smartcard_enforce passed (Result: 2, Expected: {integer: 2})
 Thu Jan 21 15:09:41 UTC 2021 auth_smartcard_certificate_trust_enforce_moderate passed (Result: 2, Expected: {integer: 2})
 Thu Jan 21 15:09:41 UTC 2021 auth_smartcard_enforce has an exemption (Reason: Broken Reader)
-----
+```
 
-TIP: To add a custom reference in front of the rule in the `{baseline}_baseline.log` use the `-r` flag along with the custom reference *(case sensitive)* when running the `generate_guidance.py` script.
+> [!TIP]
+> To add a custom reference in front of the rule in the `{baseline}_baseline.log` use the `-r` flag along with the custom reference *(case sensitive)* when running the `generate_guidance.py` script.

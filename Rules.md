@@ -1,54 +1,53 @@
-:idprefix:
-:idseparator: - 
-ifndef::env-github[:icons: font]
-ifdef::env-github[]
-:status:
-:caution-caption: :fire:
-:important-caption: :exclamation:
-:note-caption: :paperclip:
-:tip-caption: :bulb:
-:warning-caption: :warning:
-endif::[]
+# Rules YAML Format
 
-= Rules YAML Format
+**id**
 
-*id*
 The id should match the file name, without the yaml file extension.
 
-*title*
+**title**
+
 The title is a human-readable title of the rule.
 
-*discussion*
+**discussion**
+
 The discussion should provide a concise description of the intended use of the rule.
 
-*check*
+**check**
+
 Every rule will have a check. Most rules should be able to be validated and checked with a shell based check.
 
-*result*
+**result**
+
 Expected results from the check.
 
-*fix*
+**fix**
+
 The fix will appear in a document when generated. If a fix includes `[source,bash]` the fix will be used for generating the script to enforce the rule.
 
-*references*
+**references**
+
 The references include a CCE and a mapping of the security frameworks, guidance, and individual controls, which have been mapped to the rule.
 
-*macos*
+**macOS**
+
 The version of macOS for which this rule is validated.
 
-*odv*
+**odv**
+
 Sets Organization Defined Values. If a rule falls under this designation, the odv section will/should be added. At a minimum this field should contain a hint (provides a description when tailoring a baseline) and a default value which replaces the $ODV variable.
 
-*tags*
+**tags**
+
 Tags are keywords used to categorize and identify related rules and can be added to or modified as needed. Tags can also be used to make index-based searching of the rules faster and easier.
 
-*mobileconfig*
+**mobileconfig**
+
 The `mobileconfig` and `mobileconfig_info` are related. If `mobileconfig` is set to "true", the information required for creating the mobileconfig configuration profile is required in the `mobileconfig_info` area. 
 
 
-== Example:
+## Example:
 
-----
+```yaml
 id: system_settings_screensaver_timeout_enforce
 title: Enforce Screen Saver Timeout
 discussion: |
@@ -123,4 +122,4 @@ mobileconfig: true
 mobileconfig_info:
   com.apple.screensaver:
     idleTime: $ODV
-----
+```

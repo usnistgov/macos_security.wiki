@@ -1,40 +1,28 @@
-:idprefix:
-:idseparator: - 
-ifndef::env-github[:icons: font]
-ifdef::env-github[]
-:status:
-:caution-caption: :fire:
-:important-caption: :exclamation:
-:note-caption: :paperclip:
-:tip-caption: :bulb:
-:warning-caption: :warning:
-endif::[]
-
-= Baselines
+# Baselines
 
 Baseline files are used for the creation of the guide, scripts, and mobileconfig files. Each baseline defines the associated controls which are used to meet a given security profile. 
 
-*title*
+**title**
 
 A human-readable title for the baseline (e.g., "macOS 13 Security Configuration:NIST SP 800-53 Rev 5 High Impact Security Baseline"). 
 
-*description*
+**description**
 
 A description of the baseline.
 
-*authors*
+**authors**
 
 A list of authors of the baseline file.
 
-*profile*
+**profile**
 
 * section - this relates to a section (as defined in the `sections` directory) to be used in generating a baseline guide.
 * rules - the list of rules applied in the baseline which match the file name and ID of a corresponding rule.
 
 
-*Example*
+**Example**
 
-----
+```
 title: "Apple macOS 13 (Ventura) Test Baseline"
 description: |
   This guide describes the prudent actions to take when securing a macOS 12 system against the Test Baseline.   
@@ -55,4 +43,4 @@ profile:
       - audit_acls_files_configure
       - audit_acls_files_mode_configure
       - audit_acls_folder_wheel_configure
-----
+```

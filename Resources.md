@@ -14,7 +14,7 @@
 
 ### Apple Training
 
-[Developing your Mac Compliance Strategy](https://it-training.apple.com/tutorials/apt-deployment#developing-your-mac-compliance-strategy)
+[Developing your Mac Compliance Strategy](https://it-training.apple.com/tutorials/apt-compliance#developing-your-compliance-strategy)
 
 <br>
 

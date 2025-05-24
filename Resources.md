@@ -28,6 +28,8 @@
 
 [Patch Notes and Progress](https://tonyyo11.github.io/tags/mscp/)
 
+[What is the macOS Security Compliance Project](https://simplemdm.com/blog/what-is-the-macos-security-compliance-project/)
+
 <br>
 
 ### Additional Resources

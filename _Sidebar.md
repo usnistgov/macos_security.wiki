@@ -11,6 +11,7 @@
 * [**Generate Configuration Profiles**](https://github.com/usnistgov/macos_security/wiki/Generate-Configuration-Profiles)
 * [**Generate Declarative Device Management Content**](https://github.com/usnistgov/macos_security/wiki/Generate-Declarative-Device-Management-(DDM)-Content)
 * [**Compliance Script**](https://github.com/usnistgov/macos_security/wiki/Compliance-Script)
+  * [**Command Line Arguments**](https://github.com/usnistgov/macos_security/wiki/Command-Line-Arguments)
   * [**Exemptions**](https://github.com/usnistgov/macos_security/wiki/Exemptions)
 * [**Customization**](https://github.com/usnistgov/macos_security/wiki/Customization)
 * [**Generate Mapping**](https://github.com/usnistgov/macos_security/wiki/Generate-Mapping)

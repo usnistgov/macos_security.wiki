@@ -1,16 +1,4 @@
-:idprefix:
-:idseparator: - 
-ifndef::env-github[:icons: font]
-ifdef::env-github[]
-:status:
-:caution-caption: :fire:
-:important-caption: :exclamation:
-:note-caption: :paperclip:
-:tip-caption: :bulb:
-:warning-caption: :warning:
-endif::[]
-
-== generate_guidance.py script
+## generate_guidance.py script
 
 The generate_guidance script is used to generate the following:
 
@@ -23,8 +11,7 @@ The generate_guidance script is used to generate the following:
 
 When running generate guidance, the first argument given must be the baseline desired to create the asciidoc, PDF, and HTML files.
 
-[source,bash]
-----
+```bash
 python3 ./scripts/generate_guidance.py -h
 usage: generate_guidance.py [-h] [-l LOGO] [-p] [-r REFERENCE] [-s] [-x] [-H HASH] baseline
 
@@ -42,23 +29,25 @@ optional arguments:
   -s, --script          Generate the compliance script for the rules.
   -x, --xls             Generate the excel (xls) document for the rules.
   -H HASH, --hash HASH  sign the configuration profiles with subject key ID (hash value without spaces)
-----
+```
 
-*Example:*
-----
+<br>
+
+**Example:**
+
+```
 python3 scripts/generate_guidance.py baselines/800-53r5_moderate.yaml
 Profile YAML: baselines/800-53r5_moderate.yaml
 Output path: /Users/mscp/src/macos_security/build/800-53r5_moderate/800-53r5_moderate.adoc
 Generating HTML file from AsciiDoc...
 Generating PDF file from AsciiDoc...
-----
+```
 
-== generate_baseline.py
+## generate_baseline.py
 
 The generate baseline script creates a baseline.yaml which can be used for content generation. The output file can be found under `build/baselines`
 
-[source,bash]
-----
+```bash
 python3 scripts/generate_baseline.py -h
 usage: generate_baseline.py [-h] [-c] [-k KEYWORD] [-l] [-t]
 
@@ -71,21 +60,24 @@ optional arguments:
                         Keyword tag to collect rules containing the tag.
   -l, --list_tags       List the available keyword tags to search for.
   -t, --tailor          Customize the baseline to your organizations values.
-----
+```
 
-NOTE: If the script is called without any flags it will provide a list of all possible keywords.
+<br>
 
-*Example:*
-----
-python3 scripts/generate_baseline.py -k all_rules
-----
+> [!NOTE]
+> If the script is called without any flags it will provide a list of all possible keywords.
 
-== generate_scap.py
+<br>
+
+**Example:**
+
+`python3 scripts/generate_baseline.py -k all_rules`
+
+## generate_scap.py
 
 The generate oval script creates the OVAL checks required for SCAP generation.
 
-[source,bash]
-----
+```bash
 usage: generate_scap.py [-h] [-x] [-o] [-l] [-b BASELINE]
 
 Easily generate xccdf, oval, or scap datastream. If no option is defined, it will generate an scap datastream file.
@@ -97,11 +89,13 @@ optional arguments:
   -l, --list_tags       List the available keyword tags to search for.
   -b BASELINE, --baseline BASELINE
                         Choose a baseline to generate an xml file for, if none is specified it will generate for every rule found.
-----
+```
+<br>
 
-*Example:*
-----
+**Example:**
+
+```bash
 git checkout monterey
 python3 scripts/generate_scap.py
 builds an SCAP 1.3 document in build/macOS_12.0_Security_Compliance_Benchmark-Revision_3.xml 
-----
+```

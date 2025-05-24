@@ -34,6 +34,8 @@
 
 [Jamf Compliance Editor](https://trusted.jamf.com/docs/establishing-compliance-baselines)
 
+[Munki mSCP Generator](https://github.com/jc0b/munki-mscp-generator)
+
 [[Lesson 6] macOS Security Compliance Project - Jamf 170 Course](https://youtu.be/pYDfrYQrfqc?si=BnJqQqbsRcYf7DNX)
 
 [Workspace One Tutorial](https://techzone.vmware.com/resource/enforcing-macos-security-compliance-project-baselines-workspace-one-operational-tutorial)

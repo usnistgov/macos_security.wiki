@@ -39,9 +39,6 @@ Last compliance scan: No scans have been run
 Enter choice [ 1 - 4 ]
 ```
 
-> [!NOTE]
-> The `--cfc` flag will trigger a check/fix/check when running the compliance script.
-
 After running the script the results are written to `/Library/Preferences/org.{baseline}.audit.plist` and `/Library/Logs/{baseline}_baseline.log`.
 
 > [!NOTE]

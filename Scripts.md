@@ -22,6 +22,7 @@ positional arguments:
 
 optional arguments:
   -h, --help            show this help message and exit
+  -D, --ddm             Generate declarative management artifacts for the rules.
   -l LOGO, --logo LOGO  Full path to logo file to be included in the guide.
   -p, --profiles        Generate configuration profiles for the rules.
   -r REFERENCE, --reference REFERENCE

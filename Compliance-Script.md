@@ -41,9 +41,6 @@ Enter choice [ 1 - 4 ]
 
 After running the script the results are written to `/Library/Preferences/org.{baseline}.audit.plist` and `/Library/Logs/{baseline}_baseline.log`.
 
-> [!NOTE]
-> In order for the script to run commands to remediate non-compliant settings, a successful compliance scan must be run first.
-
 **800-53r5_moderate_baseline.log**
 
 ```
@@ -53,6 +50,10 @@ Thu Jan 21 15:09:41 UTC 2021 auth_pam_sudo_smartcard_enforce passed (Result: 2, 
 Thu Jan 21 15:09:41 UTC 2021 auth_smartcard_certificate_trust_enforce_moderate passed (Result: 2, Expected: {integer: 2})
 Thu Jan 21 15:09:41 UTC 2021 auth_smartcard_enforce has an exemption (Reason: Broken Reader)
 ```
+
+> [!NOTE]
+> In order for the script to run commands to remediate non-compliant settings, a successful compliance scan must be run first.
+
 
 > [!TIP]
 > To add a custom reference in front of the rule in the `{baseline}_baseline.log` use the `-r` flag along with the custom reference *(case sensitive)* when running the `generate_guidance.py` script.

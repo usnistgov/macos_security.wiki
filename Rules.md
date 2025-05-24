@@ -46,7 +46,7 @@ The `mobileconfig` and `mobileconfig_info` are related. If `mobileconfig` is set
 
 **ddm_info**
 
-If a rule can be remediated using declarative device management, `ddm_info` and all the associated keys will be present within the rule file. 
+If a rule can be applied using declarative device management, `ddm_info` and all the associated keys will be present within the rule file. 
 
 ## Example:
 

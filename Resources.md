@@ -18,6 +18,18 @@
 
 <br>
 
+### Blog Posts
+
+[Getting to Know: macOS Security Compliance Project - Part 1](https://golbiga.medium.com/getting-to-know-macos-security-compliance-project-part-1-31d0689b7c30)
+
+[Getting to Know: macOS Security Compliance Project - Part 2](https://golbiga.medium.com/getting-to-know-macos-security-compliance-project-part-2-24131b60cdfb)
+
+[Running audit and remediation on multiple OSes with mSCP and Jamf Pro](https://yearofthegeek.net/posts/running-audit-and-remdiation-on-multiple-os/)
+
+[Patch Notes and Progress](https://tonyyo11.github.io/tags/mscp/)
+
+<br>
+
 ### Additional Resources
 
 [Jamf Compliance Editor](https://trusted.jamf.com/docs/establishing-compliance-baselines)

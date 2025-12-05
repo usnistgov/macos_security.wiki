@@ -17,6 +17,7 @@ Rationale for this project:
 
 The project includes guidance from the following publications, sourced from various government agencies:
 
+**U.S. International Standards**
 * NIST 800-53 (https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
   * FISMA High
   * FISMA Moderate
@@ -25,9 +26,17 @@ The project includes guidance from the following publications, sourced from vari
 * DISA STIG (https://public.cyber.mil/stigs/downloads/)
 * CMMC 2.0 (https://dodcio.defense.gov/CMMC/)
 * CNSSI-1253 (https://www.dcsa.mil/portals/91/documents/ctp/nao/CNSSI_No1253.pdf)
+
+**Germany**
 * indigo (https://www.bsi.bund.de/EN/Themen/Oeffentliche-Verwaltung/Zulassung/mobile_Kommunikation/mobileKommunikation_node.html#doc919528bodyText2)
   * indigo Base (iOS Only)
   * indigo High (iOS Only)
+
+**Netherlands**
+* BIO (https://www.bio-overheid.nl/category/producten/bio) and (https://github.com/MinBZK/Baseline-Informatiebeveiliging-Overheid)
+* NLMAPGOV Apple Baselines
+  * NLMAPGOV Base
+  * NLMAPGOV Plus
 
 Non-governmental organizations may use other standards. For example, the Center for Internet Security (CIS) is a nonprofit that publishes its benchmarks. The following CIS projects are supported by the project: 
 
